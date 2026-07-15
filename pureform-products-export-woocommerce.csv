@@ -1,0 +1,398 @@
+Type,SKU,Name,Published,Is featured?,Visibility in catalog,Short description,Description,Date sale price starts,Date sale price ends,Tax status,Tax class,In stock?,Stock,Low stock amount,Backorders allowed?,Sold individually?,Weight (kg),Length (cm),Width (cm),Height (cm),Allow customer reviews?,Purchase note,Sale price,Regular price,Categories,Tags,Shipping class,Images,Download limit,Download expiry days,Parent,Grouped products,Upsells,Cross-sells,External URL,Button text,Position,Attribute 1 name,Attribute 1 value(s),Attribute 1 visible,Attribute 1 global,Attribute 1 default,Attribute 2 name,Attribute 2 value(s),Attribute 2 visible,Attribute 2 global,Attribute 2 default,Meta: _yoast_wpseo_title,Meta: _yoast_wpseo_metadesc
+variable,retatrutide-parent,BACKORDER ETA - 16/05/26 Retatrutide,1,0,visible,"<p>99% Purity | Research-Grade Standard</p>
+","<p><strong>Retatrutide 99% Purity | Research-Grade Standard</strong></p>
+<p><strong>Technical Specifications:</strong></p>
+<ul>
+<li><strong>Synonyms:</strong> LY3437943</li>
+<li><strong>Chemical Formula:</strong> CHClNO</li>
+<li><strong>CAS Number:</strong> 2381089-83-2</li>
+<li><strong>Molecular Weight:</strong> Approx. 5,534 g/mol</li>
+<li><strong>Purity:</strong> 99.0% (validated by Certificate of Analysis)</li>
+<li><strong>Appearance:</strong> White to off-white lyophilized powder</li>
+<li><strong>Peptide Length:</strong> 39 amino acids</li>
+<li><strong>Solubility:</strong> Fully soluble in water (H2O)</li>
+<li><strong>Quality Verification:</strong> Confirmed by RP-HPLC analysis</li>
+<li><strong>Storage Conditions:</strong> Store dry at 2-8 C; reconstituted material refrigerated and used within 6 weeks</li>
+</ul>
+<p><strong>Research Use Only. Not for human consumption.</strong></p>
+",,,taxable,,1,,,0,0,,,,,1,,,,Peptides,,,,-1,-1,,,,,,,0,Size,"10mg, 20mg",1,0,10mg,,,,,,,
+variation,retatrutide-parent,20mg,1,0,visible,,,,,taxable,,1,0,,1,0,,,,,0,,,179.95,,,,,-1,-1,sku:retatrutide-parent,,,,,,0,Size,20mg,1,0,,,,,,,,
+variation,retatrutide-parent,10mg,1,0,visible,,,,2026-05-10T00:00:00,taxable,,1,14,,0,0,,,,,0,,116.96,129.95,,,,,-1,-1,sku:retatrutide-parent,,,,,,1,Size,10mg,1,0,,,,,,,,
+variable,mots-c,BACKORDER ETA - 16/05/26 MOTS-c,1,0,visible,"<p>99% Purity | Research-Grade Standard</p>
+","<p><strong>MOTS-c 99% Purity | Research-Grade Standard</strong></p>
+<p><strong>Technical Specifications:</strong></p>
+<ul>
+<li><strong>Synonyms:</strong> Mitochondrial Open Reading Frame of the 12S rRNA Type-c</li>
+<li><strong>Chemical Formula:</strong> CHNOS</li>
+<li><strong>CAS Number:</strong> 1460502-13-6</li>
+<li><strong>Molecular Weight:</strong> Approx. 2179.3 g/mol</li>
+<li><strong>Peptide Length:</strong> 16 amino acids</li>
+<li><strong>Purity:</strong> 99.0% (validated by Certificate of Analysis)</li>
+<li><strong>Appearance:</strong> White to off-white lyophilized powder</li>
+<li><strong>Solubility:</strong> Fully soluble in water (H2O)</li>
+<li><strong>Quality Verification:</strong> Confirmed by RP-HPLC analysis</li>
+<li><strong>Storage Conditions:</strong> Store dry at 2-8 C; reconstituted material refrigerated and used within 6 weeks</li>
+</ul>
+<p><strong>Research Use Only. Not for human consumption.</strong></p>
+",,,taxable,,1,,,0,0,,,,,1,,,,Peptides,,,,-1,-1,,,,,,,0,Size,"10mg, 20mg, 40mg",1,0,10mg,,,,,,,
+variation,mots-c,40mg,1,0,visible,,,,,taxable,,1,0,,1,0,,,,,0,,,129.95,,,,,-1,-1,sku:mots-c,,,,,,0,Size,40mg,1,0,,,,,,,,
+variation,mots-c,20mg,1,0,visible,,,,,taxable,,1,0,,1,0,,,,,0,,,99.95,,,,,-1,-1,sku:mots-c,,,,,,1,Size,20mg,1,0,,,,,,,,
+variation,mots-c,10mg,1,0,visible,,,,,taxable,,1,0,,1,0,,,,,0,,,89.95,,,,,-1,-1,sku:mots-c,,,,,,2,Size,10mg,1,0,,,,,,,,
+simple,ahk-cu-50mg,BACKORDER ETA - 16/05/26 AHK-CU 50MG,1,0,visible,"<p>99% Purity | Research-Grade Standard</p>
+","<p><strong>AHK-CU (50mg) 99% Purity | Research-Grade Standard</strong></p>
+<p><strong>Technical Specifications:</strong></p>
+<ul>
+<li><strong>Product:</strong> AHK-CU 50mg</li>
+<li><strong>Purity:</strong> 99.0% research-grade standard</li>
+<li><strong>Appearance:</strong> White to off-white lyophilized powder</li>
+<li><strong>Quality Verification:</strong> Certificate of Analysis supported</li>
+<li><strong>Storage Conditions:</strong> Store dry at 2-8 C; reconstituted material refrigerated and used within 6 weeks</li>
+</ul>
+<p><strong>Research Use Only. Not for human consumption.</strong></p>
+",,,taxable,,1,0,,1,0,,,,,1,,,99.95,Peptides,,,,-1,-1,,,,,,,0,Product,AHK-CU 50mg,1,0,,Purity,99.0% research-grade standard,1,0,,,
+simple,kpv,KPV 10MG,1,0,visible,"<p>KPV (Lys-Pro-Val) 10mg &#8211; a tripeptide fragment of alpha-MSH with research applications in inflammatory pathway studies. 99%+ purity, lyophilised.</p>
+","<p>KPV (Lys-Pro-Val) 10mg - a tripeptide fragment of alpha-MSH with research applications in inflammatory pathway studies. 99%+ purity, lyophilised.</p>
+<h4>Specifications</h4>
+<table>
+<tbody>
+<tr>
+<td><strong>CAS Number</strong></td>
+<td>63149-28-6</td>
+</tr>
+<tr>
+<td><strong>Appearance</strong></td>
+<td>White lyophilised powder</td>
+</tr>
+<tr>
+<td><strong>Molecular Weight</strong></td>
+<td>~343.4 g/mol</td>
+</tr>
+<tr>
+<td><strong>Solubility</strong></td>
+<td>Sterile H2O</td>
+</tr>
+<tr>
+<td><strong>Storage</strong></td>
+<td>Keep dry at 2-8 C; once reconstituted, refrigerate and use within 30 days</td>
+</tr>
+</tbody>
+</table>
+",,,taxable,,0,0,,0,0,,,,,1,"<p>Used solely for in vitro experiments and cannot be used in clinical trials involving humans, administered to humans as part of an experiment or investigation, or supplied to another party for human investigational use.</p>
+",,99.95,Peptides,,,https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030713_da0c4916-e850-4261-98db-21e082fd0d32-1.png,-1,-1,,,,,,,0,,,,,,,,,,,,
+simple,tesamorelin,Tesamorelin 20MG,1,0,visible,"<p>Tesamorelin 10mg &#8211; a synthetic analogue of human growth hormone-releasing factor (GRF). 99%+ purity, lyophilised.</p>
+","<p>Tesamorelin 20mg - a synthetic analogue of human growth hormone-releasing factor (GRF). 99%+ purity, lyophilised.</p>
+<h4>Specifications</h4>
+<table>
+<tbody>
+<tr>
+<td><strong>CAS Number</strong></td>
+<td>218949-48-5</td>
+</tr>
+<tr>
+<td><strong>Appearance</strong></td>
+<td>White lyophilised powder</td>
+</tr>
+<tr>
+<td><strong>Molecular Weight</strong></td>
+<td>~5135.9 g/mol</td>
+</tr>
+<tr>
+<td><strong>Solubility</strong></td>
+<td>Sterile H2O</td>
+</tr>
+<tr>
+<td><strong>Storage</strong></td>
+<td>Keep dry at 2-8 C; once reconstituted, refrigerate and use within 30 days</td>
+</tr>
+</tbody>
+</table>
+",,2026-05-10T00:00:00,taxable,,0,0,,0,0,,,,,1,"<p>Used solely for in vitro experiments and cannot be used in clinical trials involving humans, administered to humans as part of an experiment or investigation, or supplied to another party for human investigational use.</p>
+",116.96,129.95,Peptides,,,https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030439_6a7e7d33-e24d-4b4b-9404-79715021c8d7.png,-1,-1,,,,,,,0,,,,,,,,,,,,
+simple,sermorelin,Sermorelin 10MG,1,0,visible,"<p>Sermorelin 10mg &#8211; a synthetic analogue of growth hormone-releasing hormone (GHRH 1-29). 99%+ purity, lyophilised, third-party COA verified.</p>
+","<p>Sermorelin 10mg - a synthetic analogue of growth hormone-releasing hormone (GHRH 1-29). 99%+ purity, lyophilised, third-party COA verified.</p>
+<h4>Specifications</h4>
+<table>
+<tbody>
+<tr>
+<td><strong>CAS Number</strong></td>
+<td>86168-78-7</td>
+</tr>
+<tr>
+<td><strong>Appearance</strong></td>
+<td>White lyophilised powder</td>
+</tr>
+<tr>
+<td><strong>Molecular Weight</strong></td>
+<td>~3357.9 g/mol</td>
+</tr>
+<tr>
+<td><strong>Solubility</strong></td>
+<td>Sterile H2O</td>
+</tr>
+<tr>
+<td><strong>Storage</strong></td>
+<td>Keep dry at 2-8 C; once reconstituted, refrigerate and use within 30 days</td>
+</tr>
+</tbody>
+</table>
+",,2026-05-10T00:00:00,taxable,,1,8,,0,0,,,,,1,"<p>Used solely for in vitro experiments and cannot be used in clinical trials involving humans, administered to humans as part of an experiment or investigation, or supplied to another party for human investigational use.</p>
+",89.96,99.95,Peptides,,,https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030048_5d9a2b53-4a8c-4459-9ac7-6f020bdb9218.png,-1,-1,,,,,,,0,,,,,,,,,,,,
+simple,dsip,DSIP 10MG,1,0,visible,"<p>Delta Sleep-Inducing Peptide (DSIP) 10mg &#8211; a neuropeptide with diverse physiological research applications. 99%+ purity, lyophilised.</p>
+","<p>Delta Sleep-Inducing Peptide (DSIP) 10mg - a neuropeptide with diverse physiological research applications. 99%+ purity, lyophilised.</p>
+<h4>Specifications</h4>
+<table>
+<tbody>
+<tr>
+<td><strong>CAS Number</strong></td>
+<td>62568-57-4</td>
+</tr>
+<tr>
+<td><strong>Appearance</strong></td>
+<td>White lyophilised powder</td>
+</tr>
+<tr>
+<td><strong>Molecular Weight</strong></td>
+<td>~848.9 g/mol</td>
+</tr>
+<tr>
+<td><strong>Solubility</strong></td>
+<td>Sterile H2O</td>
+</tr>
+<tr>
+<td><strong>Storage</strong></td>
+<td>Keep dry at 2-8 C; once reconstituted, refrigerate and use within 30 days</td>
+</tr>
+</tbody>
+</table>
+",,2026-05-10T00:00:00,taxable,,1,6,,0,0,,,,,1,"<p>Used solely for in vitro experiments and cannot be used in clinical trials involving humans, administered to humans as part of an experiment or investigation, or supplied to another party for human investigational use.</p>
+",53.96,59.95,Peptides,,,https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025623_07c905ed-8b2a-4e25-8fce-fee3a6837319.png,-1,-1,,,,,,,0,,,,,,,,,,,,
+simple,semax,Semax 10MG,1,0,visible,"<p>Semax 10mg &#8211; a synthetic peptide based on ACTH (4-10) fragment. Research-grade, lyophilised, 99%+ purity verified by HPLC.</p>
+","<p>Semax 10mg - a synthetic peptide based on ACTH (4-10) fragment. Research-grade, lyophilised, 99%+ purity verified by HPLC.</p>
+<h4>Specifications</h4>
+<table>
+<tbody>
+<tr>
+<td><strong>CAS Number</strong></td>
+<td>80714-61-0</td>
+</tr>
+<tr>
+<td><strong>Appearance</strong></td>
+<td>White lyophilised powder</td>
+</tr>
+<tr>
+<td><strong>Molecular Weight</strong></td>
+<td>~708.9 g/mol</td>
+</tr>
+<tr>
+<td><strong>Solubility</strong></td>
+<td>Sterile H2O</td>
+</tr>
+<tr>
+<td><strong>Storage</strong></td>
+<td>Keep dry at 2-8 C; once reconstituted, refrigerate and use within 30 days</td>
+</tr>
+</tbody>
+</table>
+",,2026-05-10T00:00:00,taxable,,1,7,,0,0,,,,,1,"<p>Used solely for in vitro experiments and cannot be used in clinical trials involving humans, administered to humans as part of an experiment or investigation, or supplied to another party for human investigational use.</p>
+",62.96,69.95,Peptides,,,https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025505_384e819a-09a7-482b-82e8-507bb576e997.png,-1,-1,,,,,,,0,,,,,,,,,,,,
+simple,selank,Selank 10MG,1,0,visible,"<p>Selank 10mg &#8211; a synthetic heptapeptide analogue of the endogenous tetrapeptide tuftsin. Research-grade, lyophilised, 99%+ purity.</p>
+","<p>Selank 10mg - a synthetic heptapeptide analogue of the endogenous tetrapeptide tuftsin. Research-grade, lyophilised, 99%+ purity.</p>
+<h4>Specifications</h4>
+<table>
+<tbody>
+<tr>
+<td><strong>CAS Number</strong></td>
+<td>129954-34-3</td>
+</tr>
+<tr>
+<td><strong>Appearance</strong></td>
+<td>White lyophilised powder</td>
+</tr>
+<tr>
+<td><strong>Molecular Weight</strong></td>
+<td>~751.9 g/mol</td>
+</tr>
+<tr>
+<td><strong>Solubility</strong></td>
+<td>Sterile H2O</td>
+</tr>
+<tr>
+<td><strong>Storage</strong></td>
+<td>Keep dry at 2-8 C; once reconstituted, refrigerate and use within 30 days</td>
+</tr>
+</tbody>
+</table>
+",,2026-05-10T00:00:00,taxable,,1,8,,0,0,,,,,1,"<p>Used solely for in vitro experiments and cannot be used in clinical trials involving humans, administered to humans as part of an experiment or investigation, or supplied to another party for human investigational use.</p>
+",62.96,69.95,Peptides,,,https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025253_7f73971c-5944-49de-baf1-5f64c63e5709.png,-1,-1,,,,,,,0,,,,,,,,,,,,
+simple,nad-500mg,NAD 500MG,1,0,visible,"<p>Nicotinamide Adenine Dinucleotide (NAD+) 500mg – a coenzyme essential to cellular metabolism research. 99%+ purity.</p>
+","<p>Nicotinamide Adenine Dinucleotide (NAD+) 500mg – a coenzyme essential to cellular metabolism research. 99%+ purity.</p>
+<h4>Technical Specifications</h4>
+<table>
+<tr>
+<td><strong>CAS Number</strong></td>
+<td>53-84-9</td>
+</tr>
+<tr>
+<td><strong>Molecular Weight</strong></td>
+<td>663.43 g/mol</td>
+</tr>
+<tr>
+<td><strong>Appearance</strong></td>
+<td>White lyophilised powder</td>
+</tr>
+<tr>
+<td><strong>Solubility</strong></td>
+<td>Sterile H2O</td>
+</tr>
+<tr>
+<td><strong>Storage</strong></td>
+<td>Keep dry at 2-8 C; protect from light</td>
+</tr>
+</table>
+",,2026-05-10T00:00:00,taxable,,1,3,,0,0,,,,,1,"<p>Used solely for in vitro experiments and cannot be used in clinical trials involving humans, administered to humans as part of an experiment or investigation, or supplied to another party for human investigational use.</p>
+",89.96,99.95,Peptides,,,https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_024552_1a006567-96c3-425c-96cb-1dbfdc4a3396.png,-1,-1,,,,,,,0,CAS Number,53-84-9,1,0,,Molecular Weight,663.43 g/mol,1,0,,,
+variable,bac-water,BAC Water,1,0,visible,"<p>Bacteriostatic Water 3mL – sterile water containing 0.9% benzyl alcohol. Essential for reconstituting lyophilised peptide research compounds.</p>
+","<p>Bacteriostatic Water 3mL – sterile water containing 0.9% benzyl alcohol. Essential for reconstituting lyophilised peptide research compounds.</p>
+<h4>Technical Specifications</h4>
+<table>
+<tbody>
+<tr>
+<td><strong>Volume</strong></td>
+<td>3 mL per vial</td>
+</tr>
+<tr>
+<td><strong>Benzyl Alcohol</strong></td>
+<td>0.9% v/v</td>
+</tr>
+<tr>
+<td><strong>Appearance</strong></td>
+<td>Clear, colourless liquid</td>
+</tr>
+<tr>
+<td><strong>Sterility</strong></td>
+<td>Sterile filtered</td>
+</tr>
+<tr>
+<td><strong>Storage</strong></td>
+<td>Store at room temperature; refrigerate after opening</td>
+</tr>
+</tbody>
+</table>
+",,,taxable,,1,,,0,0,,,,,1,"<p>For laboratory reconstitution use only. Not for human injection.</p>
+",,,Accessories,,,https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/photo_2026-04-13_10-38-38.jpg,-1,-1,,,,,,,0,Size,"3mL, 10mL",1,0,,Benzyl Alcohol,0.9% v/v,1,0,,,
+variation,bac-water,10mL,1,0,visible,,,,,taxable,,1,8,,0,0,,,,,0,,,17.95,,,,,-1,-1,sku:bac-water,,,,,,0,Size,10mL,1,0,,,,,,,,
+variation,bac-water,3mL,1,0,visible,,,,,taxable,,0,0,,0,0,,,,,0,,,8.95,,,,,-1,-1,sku:bac-water,,,,,,1,Size,3mL,1,0,,,,,,,,
+simple,melanotan-2,MELANOTAN 2 10MG,1,0,visible,"<p>Melanotan II 10mg – a synthetic analogue of alpha-melanocyte-stimulating hormone (a-MSH). Research-grade, lyophilised, 99%+ purity.</p>
+","<p>Melanotan II 10mg – a synthetic analogue of alpha-melanocyte-stimulating hormone (a-MSH). Research-grade, lyophilised, 99%+ purity.</p>
+<h4>Technical Specifications</h4>
+<table>
+<tr>
+<td><strong>CAS Number</strong></td>
+<td>121062-08-6</td>
+</tr>
+<tr>
+<td><strong>Molecular Weight</strong></td>
+<td>~1024.2 g/mol</td>
+</tr>
+<tr>
+<td><strong>Appearance</strong></td>
+<td>White lyophilised powder</td>
+</tr>
+<tr>
+<td><strong>Solubility</strong></td>
+<td>Sterile H2O</td>
+</tr>
+<tr>
+<td><strong>Storage</strong></td>
+<td>Keep dry at 2-8 C; once reconstituted, refrigerate and use within 30 days</td>
+</tr>
+</table>
+",,2026-05-10T00:00:00,taxable,,0,0,,0,0,,,,,1,"<p>For research use only. Not for human injection.</p>
+",62.96,69.95,Peptides,,,https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_020548_30239a1f-a930-4651-9da5-f7cb0c09e6a4.png,-1,-1,,,,,,,0,CAS Number,121062-08-6,1,0,,Molecular Weight,~1024.2 g/mol,1,0,,,
+simple,bpc-157-tb-500,BPC-157 + TB-500 BLEND 10MG,1,0,visible,"<p>BPC-157 and TB-500 combined in a research-grade lyophilised blend. Both peptides verified at 99%+ purity by HPLC and mass spectrometry.</p>
+","<p>BPC-157 and TB-500 combined in a research-grade lyophilised blend. Both peptides verified at 99%+ purity by HPLC and mass spectrometry.</p>
+<h4>Technical Specifications</h4>
+<table>
+<tr>
+<td><strong>CAS Number</strong></td>
+<td>BPC-157 (137525-51-0) / TB-500 (77591-33-4)</td>
+</tr>
+<tr>
+<td><strong>Appearance</strong></td>
+<td>White/off-white lyophilised blend</td>
+</tr>
+<tr>
+<td><strong>Solubility</strong></td>
+<td>Sterile H2O</td>
+</tr>
+<tr>
+<td><strong>Storage</strong></td>
+<td>Keep dry at 2-8 C; once reconstituted, refrigerate and use within 30 days</td>
+</tr>
+</table>
+",,2026-05-10T00:00:00,taxable,,1,15,,0,0,,,,,1,"<p>Used solely for in vitro experiments and cannot be used in clinical trials involving humans, administered to humans as part of an experiment or investigation, or supplied to another party for human investigational use.</p>
+",89.96,99.95,Peptide Blends,,,https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/BPC.png,-1,-1,,,,,,,0,CAS Number,BPC-157 (137525-51-0) / TB-500 (77591-33-4),1,0,,Appearance,White/off-white lyophilised blend,1,0,,,
+simple,ghk-cu,BACKORDER ETA - 16/05/26 GHK-CU 50MG,1,0,visible,"<p>GHK-Cu (Copper Tripeptide-1) 50mg – a naturally occurring copper complex with a distinctive blue lyophilised appearance. Research-grade, 99%+ purity.</p>
+","<p>GHK-Cu (Copper Tripeptide-1) 50mg – a naturally occurring copper complex with a distinctive blue lyophilised appearance. Research-grade, 99%+ purity.</p>
+<h4>Technical Specifications</h4>
+<table>
+<tbody>
+<tr>
+<td><strong>Synonyms</strong></td>
+<td>Gly-His-Lys Copper Peptide, Copper Tripeptide-1</td>
+</tr>
+<tr>
+<td><strong>CAS Number</strong></td>
+<td>89030-95-5</td>
+</tr>
+<tr>
+<td><strong>Molecular Weight</strong></td>
+<td>~340.8 g/mol</td>
+</tr>
+<tr>
+<td><strong>Chemical Formula</strong></td>
+<td>C14H24N6O4 Cu</td>
+</tr>
+<tr>
+<td><strong>Appearance</strong></td>
+<td>Blue lyophilised powder</td>
+</tr>
+<tr>
+<td><strong>Solubility</strong></td>
+<td>Sterile H2O</td>
+</tr>
+<tr>
+<td><strong>Storage</strong></td>
+<td>Store dry at 2-8 C; after reconstitution keep refrigerated and use within 30 days</td>
+</tr>
+</tbody>
+</table>
+",,2026-05-10T00:00:00,taxable,,1,15,,0,0,,,,,1,"<p>Used solely for in vitro experiments and cannot be used in clinical trials involving humans, administered to humans as part of an experiment or investigation, or supplied to another party for human investigational use.</p>
+",53.96,59.95,Peptides,,,https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_021610_410f29a8-beb3-46b2-a2d4-a25ba87758e7.png,-1,-1,,,,,,,0,Synonyms,"Gly-His-Lys Copper Peptide, Copper Tripeptide-1",1,0,,CAS Number,89030-95-5,1,0,,,
+simple,cjc-1295-ipamorelin,CJC-1295 + IPAMORELIN BLEND 10MG (NO DAC),1,0,visible,"<p>CJC-1295 (No DAC) combined with Ipamorelin in a single lyophilised blend. Research-grade quality verified by HPLC and mass spectrometry.</p>
+","<p>CJC-1295 (No DAC) combined with Ipamorelin in a single lyophilised blend. Research-grade quality verified by HPLC and mass spectrometry.</p>
+<h4>Technical Specifications</h4>
+<table>
+<tr>
+<td><strong>CAS Number</strong></td>
+<td>CJC-1295 (863288-34-0) / Ipamorelin (170851-70-4)</td>
+</tr>
+<tr>
+<td><strong>Molecular Weight</strong></td>
+<td>CJC-1295 ~3367.9 g/mol / Ipamorelin ~711.8 g/mol</td>
+</tr>
+<tr>
+<td><strong>Appearance</strong></td>
+<td>White lyophilised powder</td>
+</tr>
+<tr>
+<td><strong>Solubility</strong></td>
+<td>Sterile H2O</td>
+</tr>
+<tr>
+<td><strong>Storage</strong></td>
+<td>Keep dry at 2-8 C; once reconstituted, refrigerate and use within 30 days</td>
+</tr>
+</table>
+",,2026-05-10T00:00:00,taxable,,1,19,,0,0,,,,,1,"<p>Used solely for in vitro experiments and cannot be used in clinical trials involving humans, administered to humans as part of an experiment or investigation, or supplied to another party for human investigational use.</p>
+",116.96,129.95,Peptide Blends,,,https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_015407_18e44f34-11bd-45e0-8499-f448108ac84e.png,-1,-1,,,,,,,0,CAS Number,CJC-1295 (863288-34-0) / Ipamorelin (170851-70-4),1,0,,Molecular Weight,CJC-1295 ~3367.9 g/mol / Ipamorelin ~711.8 g/mol,1,0,,,

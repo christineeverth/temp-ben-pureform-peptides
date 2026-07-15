@@ -1,0 +1,3412 @@
+[
+  {
+    "product": {
+      "id": 484,
+      "name": "BACKORDER ETA - 16/05/26 Retatrutide",
+      "slug": "retatrutide",
+      "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/retatrutide/",
+      "date_created": "2026-05-10T00:00:24",
+      "date_created_gmt": "2026-05-09T14:00:24",
+      "date_modified": "2026-05-20T14:53:42",
+      "date_modified_gmt": "2026-05-20T04:53:42",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p><strong>Retatrutide 99% Purity | Research-Grade Standard</strong></p>\n<p><strong>Technical Specifications:</strong></p>\n<ul>\n<li><strong>Synonyms:</strong> LY3437943</li>\n<li><strong>Chemical Formula:</strong> CHClNO</li>\n<li><strong>CAS Number:</strong> 2381089-83-2</li>\n<li><strong>Molecular Weight:</strong> Approx. 5,534 g/mol</li>\n<li><strong>Purity:</strong> 99.0% (validated by Certificate of Analysis)</li>\n<li><strong>Appearance:</strong> White to off-white lyophilized powder</li>\n<li><strong>Peptide Length:</strong> 39 amino acids</li>\n<li><strong>Solubility:</strong> Fully soluble in water (H2O)</li>\n<li><strong>Quality Verification:</strong> Confirmed by RP-HPLC analysis</li>\n<li><strong>Storage Conditions:</strong> Store dry at 2-8 C; reconstituted material refrigerated and used within 6 weeks</li>\n</ul>\n<p><strong>Research Use Only. Not for human consumption.</strong></p>\n",
+      "short_description": "<p>99% Purity | Research-Grade Standard</p>\n",
+      "sku": "retatrutide-parent",
+      "price": "129.95",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 6,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 1376,
+          "name": "Peptides",
+          "slug": "peptides"
+        }
+      ],
+      "brands": [],
+      "tags": [],
+      "images": [],
+      "attributes": [
+        {
+          "id": 0,
+          "name": "Size",
+          "slug": "Size",
+          "position": 0,
+          "visible": true,
+          "variation": true,
+          "options": [
+            "10mg",
+            "20mg"
+          ]
+        }
+      ],
+      "default_attributes": [
+        {
+          "id": 0,
+          "name": "Size",
+          "option": "10mg"
+        }
+      ],
+      "variations": [
+        485,
+        486
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\" aria-hidden=\"true\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>129.95</bdi></span> <span aria-hidden=\"true\">&ndash;</span> <span class=\"woocommerce-Price-amount amount\" aria-hidden=\"true\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>179.95</bdi></span><span class=\"screen-reader-text\">Price range: &#36;129.95 through &#36;179.95</span>",
+      "related_ids": [
+        82,
+        478,
+        73,
+        84,
+        81
+      ],
+      "meta_data": [
+        {
+          "id": 3530,
+          "key": "_wpcom_is_markdown",
+          "value": "1"
+        },
+        {
+          "id": 3549,
+          "key": "_product_addons_exclude_global",
+          "value": "0"
+        },
+        {
+          "id": 3550,
+          "key": "_product_addons",
+          "value": []
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "exclude_global_add_ons": [],
+      "addons": [],
+      "jetpack_likes_enabled": true,
+      "jetpack_sharing_enabled": true,
+      "product_variations": [
+        {
+          "id": 485,
+          "on_sale": false,
+          "regular_price": 129.95,
+          "sale_price": 116.96,
+          "sku": "retatrutide-parent",
+          "quantity": 14,
+          "stock": 14,
+          "attributes": [
+            {
+              "name": "Size",
+              "slug": "size",
+              "option": "10mg"
+            }
+          ]
+        },
+        {
+          "id": 486,
+          "on_sale": false,
+          "regular_price": 179.95,
+          "sale_price": 0,
+          "sku": "retatrutide-parent",
+          "quantity": "",
+          "stock": 0,
+          "attributes": [
+            {
+              "name": "Size",
+              "slug": "size",
+              "option": "20mg"
+            }
+          ]
+        }
+      ],
+      "_links": {
+        "self": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/484",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    "variations": [
+      {
+        "id": 486,
+        "type": "variation",
+        "date_created": "2026-05-10T00:00:27",
+        "date_created_gmt": "2026-05-09T14:00:27",
+        "date_modified": "2026-05-20T14:53:42",
+        "date_modified_gmt": "2026-05-20T04:53:42",
+        "description": "",
+        "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/retatrutide/?attribute_size=20mg",
+        "sku": "retatrutide-parent",
+        "global_unique_id": "",
+        "price": "179.95",
+        "regular_price": "179.95",
+        "sale_price": "",
+        "date_on_sale_from": null,
+        "date_on_sale_from_gmt": null,
+        "date_on_sale_to": null,
+        "date_on_sale_to_gmt": null,
+        "on_sale": false,
+        "status": "publish",
+        "purchasable": true,
+        "virtual": false,
+        "downloadable": false,
+        "downloads": [],
+        "download_limit": -1,
+        "download_expiry": -1,
+        "tax_status": "taxable",
+        "tax_class": "",
+        "manage_stock": true,
+        "stock_quantity": 0,
+        "stock_status": "onbackorder",
+        "backorders": "notify",
+        "backorders_allowed": true,
+        "backordered": true,
+        "low_stock_amount": null,
+        "weight": "",
+        "dimensions": {
+          "length": "",
+          "width": "",
+          "height": ""
+        },
+        "shipping_class": "",
+        "shipping_class_id": 0,
+        "image": null,
+        "attributes": [
+          {
+            "id": 0,
+            "name": "Size",
+            "slug": "size",
+            "option": "20mg"
+          }
+        ],
+        "menu_order": 0,
+        "meta_data": [],
+        "name": "20mg",
+        "parent_id": 484,
+        "product_variations": [],
+        "_links": {
+          "self": [
+            {
+              "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/484/variations/486",
+              "targetHints": {
+                "allow": [
+                  "GET",
+                  "POST",
+                  "PUT",
+                  "PATCH",
+                  "DELETE"
+                ]
+              }
+            }
+          ],
+          "collection": [
+            {
+              "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/484/variations"
+            }
+          ],
+          "up": [
+            {
+              "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/484"
+            }
+          ]
+        }
+      },
+      {
+        "id": 485,
+        "type": "variation",
+        "date_created": "2026-05-10T00:00:26",
+        "date_created_gmt": "2026-05-09T14:00:26",
+        "date_modified": "2026-05-17T21:58:44",
+        "date_modified_gmt": "2026-05-17T11:58:44",
+        "description": "",
+        "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/retatrutide/?attribute_size=10mg",
+        "sku": "retatrutide-parent",
+        "global_unique_id": "",
+        "price": "129.95",
+        "regular_price": "129.95",
+        "sale_price": "116.96",
+        "date_on_sale_from": null,
+        "date_on_sale_from_gmt": null,
+        "date_on_sale_to": "2026-05-10T00:00:00",
+        "date_on_sale_to_gmt": "2026-05-09T14:00:00",
+        "on_sale": false,
+        "status": "publish",
+        "purchasable": true,
+        "virtual": false,
+        "downloadable": false,
+        "downloads": [],
+        "download_limit": -1,
+        "download_expiry": -1,
+        "tax_status": "taxable",
+        "tax_class": "",
+        "manage_stock": true,
+        "stock_quantity": 14,
+        "stock_status": "instock",
+        "backorders": "no",
+        "backorders_allowed": false,
+        "backordered": false,
+        "low_stock_amount": null,
+        "weight": "",
+        "dimensions": {
+          "length": "",
+          "width": "",
+          "height": ""
+        },
+        "shipping_class": "",
+        "shipping_class_id": 0,
+        "image": null,
+        "attributes": [
+          {
+            "id": 0,
+            "name": "Size",
+            "slug": "size",
+            "option": "10mg"
+          }
+        ],
+        "menu_order": 0,
+        "meta_data": [],
+        "name": "10mg",
+        "parent_id": 484,
+        "product_variations": [],
+        "_links": {
+          "self": [
+            {
+              "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/484/variations/485",
+              "targetHints": {
+                "allow": [
+                  "GET",
+                  "POST",
+                  "PUT",
+                  "PATCH",
+                  "DELETE"
+                ]
+              }
+            }
+          ],
+          "collection": [
+            {
+              "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/484/variations"
+            }
+          ],
+          "up": [
+            {
+              "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/484"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "product": {
+      "id": 480,
+      "name": "BACKORDER ETA - 16/05/26 MOTS-c",
+      "slug": "mots-c",
+      "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/mots-c/",
+      "date_created": "2026-05-09T23:33:29",
+      "date_created_gmt": "2026-05-09T13:33:29",
+      "date_modified": "2026-05-09T23:37:42",
+      "date_modified_gmt": "2026-05-09T13:37:42",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p><strong>MOTS-c 99% Purity | Research-Grade Standard</strong></p>\n<p><strong>Technical Specifications:</strong></p>\n<ul>\n<li><strong>Synonyms:</strong> Mitochondrial Open Reading Frame of the 12S rRNA Type-c</li>\n<li><strong>Chemical Formula:</strong> CHNOS</li>\n<li><strong>CAS Number:</strong> 1460502-13-6</li>\n<li><strong>Molecular Weight:</strong> Approx. 2179.3 g/mol</li>\n<li><strong>Peptide Length:</strong> 16 amino acids</li>\n<li><strong>Purity:</strong> 99.0% (validated by Certificate of Analysis)</li>\n<li><strong>Appearance:</strong> White to off-white lyophilized powder</li>\n<li><strong>Solubility:</strong> Fully soluble in water (H2O)</li>\n<li><strong>Quality Verification:</strong> Confirmed by RP-HPLC analysis</li>\n<li><strong>Storage Conditions:</strong> Store dry at 2-8 C; reconstituted material refrigerated and used within 6 weeks</li>\n</ul>\n<p><strong>Research Use Only. Not for human consumption.</strong></p>\n",
+      "short_description": "<p>99% Purity | Research-Grade Standard</p>\n",
+      "sku": "mots-c",
+      "price": "89.95",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": true,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 1376,
+          "name": "Peptides",
+          "slug": "peptides"
+        }
+      ],
+      "brands": [],
+      "tags": [],
+      "images": [],
+      "attributes": [
+        {
+          "id": 0,
+          "name": "Size",
+          "slug": "Size",
+          "position": 0,
+          "visible": true,
+          "variation": true,
+          "options": [
+            "10mg",
+            "20mg",
+            "40mg"
+          ]
+        }
+      ],
+      "default_attributes": [
+        {
+          "id": 0,
+          "name": "Size",
+          "option": "10mg"
+        }
+      ],
+      "variations": [
+        481,
+        482,
+        483
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\" aria-hidden=\"true\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>89.95</bdi></span> <span aria-hidden=\"true\">&ndash;</span> <span class=\"woocommerce-Price-amount amount\" aria-hidden=\"true\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>129.95</bdi></span><span class=\"screen-reader-text\">Price range: &#36;89.95 through &#36;129.95</span>",
+      "related_ids": [
+        82,
+        484,
+        84,
+        78,
+        478
+      ],
+      "meta_data": [
+        {
+          "id": 3442,
+          "key": "_wpcom_is_markdown",
+          "value": "1"
+        },
+        {
+          "id": 3461,
+          "key": "_product_addons_exclude_global",
+          "value": "0"
+        },
+        {
+          "id": 3462,
+          "key": "_product_addons",
+          "value": []
+        }
+      ],
+      "stock_status": "onbackorder",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "exclude_global_add_ons": [],
+      "addons": [],
+      "jetpack_likes_enabled": true,
+      "jetpack_sharing_enabled": true,
+      "product_variations": [
+        {
+          "id": 481,
+          "on_sale": false,
+          "regular_price": 89.95,
+          "sale_price": 0,
+          "sku": "mots-c",
+          "quantity": "",
+          "stock": 0,
+          "attributes": [
+            {
+              "name": "Size",
+              "slug": "size",
+              "option": "10mg"
+            }
+          ]
+        },
+        {
+          "id": 482,
+          "on_sale": false,
+          "regular_price": 99.95,
+          "sale_price": 0,
+          "sku": "mots-c",
+          "quantity": "",
+          "stock": 0,
+          "attributes": [
+            {
+              "name": "Size",
+              "slug": "size",
+              "option": "20mg"
+            }
+          ]
+        },
+        {
+          "id": 483,
+          "on_sale": false,
+          "regular_price": 129.95,
+          "sale_price": 0,
+          "sku": "mots-c",
+          "quantity": "",
+          "stock": 0,
+          "attributes": [
+            {
+              "name": "Size",
+              "slug": "size",
+              "option": "40mg"
+            }
+          ]
+        }
+      ],
+      "_links": {
+        "self": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/480",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    "variations": [
+      {
+        "id": 483,
+        "type": "variation",
+        "date_created": "2026-05-09T23:33:34",
+        "date_created_gmt": "2026-05-09T13:33:34",
+        "date_modified": "2026-05-09T23:33:34",
+        "date_modified_gmt": "2026-05-09T13:33:34",
+        "description": "",
+        "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/mots-c/?attribute_size=40mg",
+        "sku": "mots-c",
+        "global_unique_id": "",
+        "price": "129.95",
+        "regular_price": "129.95",
+        "sale_price": "",
+        "date_on_sale_from": null,
+        "date_on_sale_from_gmt": null,
+        "date_on_sale_to": null,
+        "date_on_sale_to_gmt": null,
+        "on_sale": false,
+        "status": "publish",
+        "purchasable": true,
+        "virtual": false,
+        "downloadable": false,
+        "downloads": [],
+        "download_limit": -1,
+        "download_expiry": -1,
+        "tax_status": "taxable",
+        "tax_class": "",
+        "manage_stock": true,
+        "stock_quantity": 0,
+        "stock_status": "onbackorder",
+        "backorders": "notify",
+        "backorders_allowed": true,
+        "backordered": true,
+        "low_stock_amount": null,
+        "weight": "",
+        "dimensions": {
+          "length": "",
+          "width": "",
+          "height": ""
+        },
+        "shipping_class": "",
+        "shipping_class_id": 0,
+        "image": null,
+        "attributes": [
+          {
+            "id": 0,
+            "name": "Size",
+            "slug": "size",
+            "option": "40mg"
+          }
+        ],
+        "menu_order": 0,
+        "meta_data": [],
+        "name": "40mg",
+        "parent_id": 480,
+        "product_variations": [],
+        "_links": {
+          "self": [
+            {
+              "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/480/variations/483",
+              "targetHints": {
+                "allow": [
+                  "GET",
+                  "POST",
+                  "PUT",
+                  "PATCH",
+                  "DELETE"
+                ]
+              }
+            }
+          ],
+          "collection": [
+            {
+              "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/480/variations"
+            }
+          ],
+          "up": [
+            {
+              "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/480"
+            }
+          ]
+        }
+      },
+      {
+        "id": 482,
+        "type": "variation",
+        "date_created": "2026-05-09T23:33:33",
+        "date_created_gmt": "2026-05-09T13:33:33",
+        "date_modified": "2026-05-09T23:33:33",
+        "date_modified_gmt": "2026-05-09T13:33:33",
+        "description": "",
+        "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/mots-c/?attribute_size=20mg",
+        "sku": "mots-c",
+        "global_unique_id": "",
+        "price": "99.95",
+        "regular_price": "99.95",
+        "sale_price": "",
+        "date_on_sale_from": null,
+        "date_on_sale_from_gmt": null,
+        "date_on_sale_to": null,
+        "date_on_sale_to_gmt": null,
+        "on_sale": false,
+        "status": "publish",
+        "purchasable": true,
+        "virtual": false,
+        "downloadable": false,
+        "downloads": [],
+        "download_limit": -1,
+        "download_expiry": -1,
+        "tax_status": "taxable",
+        "tax_class": "",
+        "manage_stock": true,
+        "stock_quantity": 0,
+        "stock_status": "onbackorder",
+        "backorders": "notify",
+        "backorders_allowed": true,
+        "backordered": true,
+        "low_stock_amount": null,
+        "weight": "",
+        "dimensions": {
+          "length": "",
+          "width": "",
+          "height": ""
+        },
+        "shipping_class": "",
+        "shipping_class_id": 0,
+        "image": null,
+        "attributes": [
+          {
+            "id": 0,
+            "name": "Size",
+            "slug": "size",
+            "option": "20mg"
+          }
+        ],
+        "menu_order": 0,
+        "meta_data": [],
+        "name": "20mg",
+        "parent_id": 480,
+        "product_variations": [],
+        "_links": {
+          "self": [
+            {
+              "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/480/variations/482",
+              "targetHints": {
+                "allow": [
+                  "GET",
+                  "POST",
+                  "PUT",
+                  "PATCH",
+                  "DELETE"
+                ]
+              }
+            }
+          ],
+          "collection": [
+            {
+              "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/480/variations"
+            }
+          ],
+          "up": [
+            {
+              "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/480"
+            }
+          ]
+        }
+      },
+      {
+        "id": 481,
+        "type": "variation",
+        "date_created": "2026-05-09T23:33:31",
+        "date_created_gmt": "2026-05-09T13:33:31",
+        "date_modified": "2026-05-09T23:37:42",
+        "date_modified_gmt": "2026-05-09T13:37:42",
+        "description": "",
+        "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/mots-c/?attribute_size=10mg",
+        "sku": "mots-c",
+        "global_unique_id": "",
+        "price": "89.95",
+        "regular_price": "89.95",
+        "sale_price": "",
+        "date_on_sale_from": null,
+        "date_on_sale_from_gmt": null,
+        "date_on_sale_to": null,
+        "date_on_sale_to_gmt": null,
+        "on_sale": false,
+        "status": "publish",
+        "purchasable": true,
+        "virtual": false,
+        "downloadable": false,
+        "downloads": [],
+        "download_limit": -1,
+        "download_expiry": -1,
+        "tax_status": "taxable",
+        "tax_class": "",
+        "manage_stock": true,
+        "stock_quantity": 0,
+        "stock_status": "onbackorder",
+        "backorders": "notify",
+        "backorders_allowed": true,
+        "backordered": true,
+        "low_stock_amount": null,
+        "weight": "",
+        "dimensions": {
+          "length": "",
+          "width": "",
+          "height": ""
+        },
+        "shipping_class": "",
+        "shipping_class_id": 0,
+        "image": null,
+        "attributes": [
+          {
+            "id": 0,
+            "name": "Size",
+            "slug": "size",
+            "option": "10mg"
+          }
+        ],
+        "menu_order": 0,
+        "meta_data": [],
+        "name": "10mg",
+        "parent_id": 480,
+        "product_variations": [],
+        "_links": {
+          "self": [
+            {
+              "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/480/variations/481",
+              "targetHints": {
+                "allow": [
+                  "GET",
+                  "POST",
+                  "PUT",
+                  "PATCH",
+                  "DELETE"
+                ]
+              }
+            }
+          ],
+          "collection": [
+            {
+              "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/480/variations"
+            }
+          ],
+          "up": [
+            {
+              "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/480"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "product": {
+      "id": 478,
+      "name": "BACKORDER ETA - 16/05/26 AHK-CU 50MG",
+      "slug": "ahk-cu-50mg",
+      "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/ahk-cu-50mg/",
+      "date_created": "2026-05-09T23:26:52",
+      "date_created_gmt": "2026-05-09T13:26:52",
+      "date_modified": "2026-05-09T23:26:52",
+      "date_modified_gmt": "2026-05-09T13:26:52",
+      "type": "simple",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p><strong>AHK-CU (50mg) 99% Purity | Research-Grade Standard</strong></p>\n<p><strong>Technical Specifications:</strong></p>\n<ul>\n<li><strong>Product:</strong> AHK-CU 50mg</li>\n<li><strong>Purity:</strong> 99.0% research-grade standard</li>\n<li><strong>Appearance:</strong> White to off-white lyophilized powder</li>\n<li><strong>Quality Verification:</strong> Certificate of Analysis supported</li>\n<li><strong>Storage Conditions:</strong> Store dry at 2-8 C; reconstituted material refrigerated and used within 6 weeks</li>\n</ul>\n<p><strong>Research Use Only. Not for human consumption.</strong></p>\n",
+      "short_description": "<p>99% Purity | Research-Grade Standard</p>\n",
+      "sku": "ahk-cu-50mg",
+      "price": "99.95",
+      "regular_price": "99.95",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": true,
+      "stock_quantity": 0,
+      "backorders": "notify",
+      "backorders_allowed": true,
+      "backordered": true,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 1376,
+          "name": "Peptides",
+          "slug": "peptides"
+        }
+      ],
+      "brands": [],
+      "tags": [],
+      "images": [],
+      "attributes": [
+        {
+          "id": 0,
+          "name": "Product",
+          "slug": "Product",
+          "position": 0,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "AHK-CU 50mg"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Purity",
+          "slug": "Purity",
+          "position": 1,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "99.0% research-grade standard"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Appearance",
+          "slug": "Appearance",
+          "position": 2,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "White to off-white lyophilized powder"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Quality Verification",
+          "slug": "Quality Verification",
+          "position": 3,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "Certificate of Analysis supported"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Storage Conditions",
+          "slug": "Storage Conditions",
+          "position": 4,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "Store dry at 2-8 C; reconstituted material refrigerated and used within 6 weeks"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>99.95</bdi></span>",
+      "related_ids": [
+        76,
+        81,
+        84,
+        480,
+        82
+      ],
+      "meta_data": [
+        {
+          "id": 3398,
+          "key": "_wpcom_is_markdown",
+          "value": "1"
+        },
+        {
+          "id": 3418,
+          "key": "_product_addons_exclude_global",
+          "value": "0"
+        },
+        {
+          "id": 3419,
+          "key": "_product_addons",
+          "value": []
+        }
+      ],
+      "stock_status": "onbackorder",
+      "has_options": false,
+      "post_password": "",
+      "global_unique_id": "",
+      "exclude_global_add_ons": [],
+      "addons": [],
+      "jetpack_likes_enabled": true,
+      "jetpack_sharing_enabled": true,
+      "product_variations": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/478",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    "variations": []
+  },
+  {
+    "product": {
+      "id": 84,
+      "name": "KPV 10MG",
+      "slug": "kpv-10mg",
+      "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/kpv-10mg/",
+      "date_created": "2026-04-12T12:14:08",
+      "date_created_gmt": "2026-04-12T02:14:08",
+      "date_modified": "2026-05-07T21:45:43",
+      "date_modified_gmt": "2026-05-07T11:45:43",
+      "type": "simple",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>KPV (Lys-Pro-Val) 10mg - a tripeptide fragment of alpha-MSH with research applications in inflammatory pathway studies. 99%+ purity, lyophilised.</p>\n<h4>Specifications</h4>\n<table>\n<tbody>\n<tr>\n<td><strong>CAS Number</strong></td>\n<td>63149-28-6</td>\n</tr>\n<tr>\n<td><strong>Appearance</strong></td>\n<td>White lyophilised powder</td>\n</tr>\n<tr>\n<td><strong>Molecular Weight</strong></td>\n<td>~343.4 g/mol</td>\n</tr>\n<tr>\n<td><strong>Solubility</strong></td>\n<td>Sterile H2O</td>\n</tr>\n<tr>\n<td><strong>Storage</strong></td>\n<td>Keep dry at 2-8 C; once reconstituted, refrigerate and use within 30 days</td>\n</tr>\n</tbody>\n</table>\n",
+      "short_description": "<p>KPV (Lys-Pro-Val) 10mg &#8211; a tripeptide fragment of alpha-MSH with research applications in inflammatory pathway studies. 99%+ purity, lyophilised.</p>\n",
+      "sku": "kpv",
+      "price": "99.95",
+      "regular_price": "99.95",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": true,
+      "stock_quantity": 0,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "<p>Used solely for in vitro experiments and cannot be used in clinical trials involving humans, administered to humans as part of an experiment or investigation, or supplied to another party for human investigational use.</p>\n",
+      "categories": [
+        {
+          "id": 1376,
+          "name": "Peptides",
+          "slug": "peptides"
+        }
+      ],
+      "brands": [],
+      "tags": [],
+      "images": [
+        {
+          "id": 85,
+          "date_created": "2026-04-12T22:17:01",
+          "date_created_gmt": "2026-04-12T02:17:01",
+          "date_modified": "2026-04-12T22:17:01",
+          "date_modified_gmt": "2026-04-12T02:17:01",
+          "src": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030713_da0c4916-e850-4261-98db-21e082fd0d32-1.png",
+          "name": "hf_20260410_030713_da0c4916-e850-4261-98db-21e082fd0d32",
+          "alt": "",
+          "srcset": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030713_da0c4916-e850-4261-98db-21e082fd0d32-1.png 1024w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030713_da0c4916-e850-4261-98db-21e082fd0d32-1-300x300.png 300w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030713_da0c4916-e850-4261-98db-21e082fd0d32-1-150x150.png 150w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030713_da0c4916-e850-4261-98db-21e082fd0d32-1-768x768.png 768w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030713_da0c4916-e850-4261-98db-21e082fd0d32-1-600x600.png 600w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030713_da0c4916-e850-4261-98db-21e082fd0d32-1-100x100.png 100w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px",
+          "thumbnail": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030713_da0c4916-e850-4261-98db-21e082fd0d32-1-300x300.png"
+        }
+      ],
+      "attributes": [],
+      "default_attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>99.95</bdi></span>",
+      "related_ids": [
+        484,
+        73,
+        81,
+        83,
+        80
+      ],
+      "meta_data": [
+        {
+          "id": 525,
+          "key": "_wpas_done_all",
+          "value": "1"
+        },
+        {
+          "id": 562,
+          "key": "_last_editor_used_jetpack",
+          "value": "classic-editor"
+        },
+        {
+          "id": 591,
+          "key": "_product_addons",
+          "value": []
+        },
+        {
+          "id": 592,
+          "key": "_product_addons_exclude_global",
+          "value": "0"
+        }
+      ],
+      "stock_status": "outofstock",
+      "has_options": false,
+      "post_password": "",
+      "global_unique_id": "",
+      "exclude_global_add_ons": [],
+      "addons": [],
+      "jetpack_likes_enabled": true,
+      "jetpack_sharing_enabled": true,
+      "product_variations": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/84",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    "variations": []
+  },
+  {
+    "product": {
+      "id": 83,
+      "name": "Tesamorelin 20MG",
+      "slug": "tesamorelin-10mg",
+      "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/tesamorelin-10mg/",
+      "date_created": "2026-04-12T12:14:08",
+      "date_created_gmt": "2026-04-12T02:14:08",
+      "date_modified": "2026-05-11T11:02:08",
+      "date_modified_gmt": "2026-05-11T01:02:08",
+      "type": "simple",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Tesamorelin 20mg - a synthetic analogue of human growth hormone-releasing factor (GRF). 99%+ purity, lyophilised.</p>\n<h4>Specifications</h4>\n<table>\n<tbody>\n<tr>\n<td><strong>CAS Number</strong></td>\n<td>218949-48-5</td>\n</tr>\n<tr>\n<td><strong>Appearance</strong></td>\n<td>White lyophilised powder</td>\n</tr>\n<tr>\n<td><strong>Molecular Weight</strong></td>\n<td>~5135.9 g/mol</td>\n</tr>\n<tr>\n<td><strong>Solubility</strong></td>\n<td>Sterile H2O</td>\n</tr>\n<tr>\n<td><strong>Storage</strong></td>\n<td>Keep dry at 2-8 C; once reconstituted, refrigerate and use within 30 days</td>\n</tr>\n</tbody>\n</table>\n",
+      "short_description": "<p>Tesamorelin 10mg &#8211; a synthetic analogue of human growth hormone-releasing factor (GRF). 99%+ purity, lyophilised.</p>\n",
+      "sku": "tesamorelin",
+      "price": "129.95",
+      "regular_price": "129.95",
+      "sale_price": "116.96",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": "2026-05-10T00:00:00",
+      "date_on_sale_to_gmt": "2026-05-09T14:00:00",
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 12,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": true,
+      "stock_quantity": 0,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "<p>Used solely for in vitro experiments and cannot be used in clinical trials involving humans, administered to humans as part of an experiment or investigation, or supplied to another party for human investigational use.</p>\n",
+      "categories": [
+        {
+          "id": 1376,
+          "name": "Peptides",
+          "slug": "peptides"
+        }
+      ],
+      "brands": [],
+      "tags": [],
+      "images": [
+        {
+          "id": 53,
+          "date_created": "2026-04-11T22:29:24",
+          "date_created_gmt": "2026-04-11T02:29:24",
+          "date_modified": "2026-05-02T07:53:09",
+          "date_modified_gmt": "2026-05-01T11:53:09",
+          "src": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030439_6a7e7d33-e24d-4b4b-9404-79715021c8d7.png",
+          "name": "hf_20260410_030439_6a7e7d33-e24d-4b4b-9404-79715021c8d7",
+          "alt": "",
+          "srcset": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030439_6a7e7d33-e24d-4b4b-9404-79715021c8d7.png 1024w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030439_6a7e7d33-e24d-4b4b-9404-79715021c8d7-300x300.png 300w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030439_6a7e7d33-e24d-4b4b-9404-79715021c8d7-150x150.png 150w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030439_6a7e7d33-e24d-4b4b-9404-79715021c8d7-768x768.png 768w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030439_6a7e7d33-e24d-4b4b-9404-79715021c8d7-600x600.png 600w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030439_6a7e7d33-e24d-4b4b-9404-79715021c8d7-100x100.png 100w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px",
+          "thumbnail": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030439_6a7e7d33-e24d-4b4b-9404-79715021c8d7-300x300.png"
+        }
+      ],
+      "attributes": [],
+      "default_attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>129.95</bdi></span>",
+      "related_ids": [
+        79,
+        81,
+        78,
+        480,
+        82
+      ],
+      "meta_data": [
+        {
+          "id": 504,
+          "key": "_wpas_done_all",
+          "value": "1"
+        },
+        {
+          "id": 566,
+          "key": "_last_editor_used_jetpack",
+          "value": "classic-editor"
+        },
+        {
+          "id": 595,
+          "key": "_product_addons",
+          "value": []
+        },
+        {
+          "id": 596,
+          "key": "_product_addons_exclude_global",
+          "value": "0"
+        },
+        {
+          "id": 1587,
+          "key": "_wpcom_is_markdown",
+          "value": "1"
+        }
+      ],
+      "stock_status": "outofstock",
+      "has_options": false,
+      "post_password": "",
+      "global_unique_id": "",
+      "exclude_global_add_ons": [],
+      "addons": [],
+      "jetpack_likes_enabled": true,
+      "jetpack_sharing_enabled": true,
+      "product_variations": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/83",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    "variations": []
+  },
+  {
+    "product": {
+      "id": 82,
+      "name": "Sermorelin 10MG",
+      "slug": "sermorelin-10mg",
+      "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/sermorelin-10mg/",
+      "date_created": "2026-04-12T12:14:08",
+      "date_created_gmt": "2026-04-12T02:14:08",
+      "date_modified": "2026-05-10T00:00:23",
+      "date_modified_gmt": "2026-05-09T14:00:23",
+      "type": "simple",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Sermorelin 10mg - a synthetic analogue of growth hormone-releasing hormone (GHRH 1-29). 99%+ purity, lyophilised, third-party COA verified.</p>\n<h4>Specifications</h4>\n<table>\n<tbody>\n<tr>\n<td><strong>CAS Number</strong></td>\n<td>86168-78-7</td>\n</tr>\n<tr>\n<td><strong>Appearance</strong></td>\n<td>White lyophilised powder</td>\n</tr>\n<tr>\n<td><strong>Molecular Weight</strong></td>\n<td>~3357.9 g/mol</td>\n</tr>\n<tr>\n<td><strong>Solubility</strong></td>\n<td>Sterile H2O</td>\n</tr>\n<tr>\n<td><strong>Storage</strong></td>\n<td>Keep dry at 2-8 C; once reconstituted, refrigerate and use within 30 days</td>\n</tr>\n</tbody>\n</table>\n",
+      "short_description": "<p>Sermorelin 10mg &#8211; a synthetic analogue of growth hormone-releasing hormone (GHRH 1-29). 99%+ purity, lyophilised, third-party COA verified.</p>\n",
+      "sku": "sermorelin",
+      "price": "99.95",
+      "regular_price": "99.95",
+      "sale_price": "89.96",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": "2026-05-10T00:00:00",
+      "date_on_sale_to_gmt": "2026-05-09T14:00:00",
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": true,
+      "stock_quantity": 8,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "<p>Used solely for in vitro experiments and cannot be used in clinical trials involving humans, administered to humans as part of an experiment or investigation, or supplied to another party for human investigational use.</p>\n",
+      "categories": [
+        {
+          "id": 1376,
+          "name": "Peptides",
+          "slug": "peptides"
+        }
+      ],
+      "brands": [],
+      "tags": [],
+      "images": [
+        {
+          "id": 54,
+          "date_created": "2026-04-11T22:29:41",
+          "date_created_gmt": "2026-04-11T02:29:41",
+          "date_modified": "2026-04-11T22:29:41",
+          "date_modified_gmt": "2026-04-11T02:29:41",
+          "src": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030048_5d9a2b53-4a8c-4459-9ac7-6f020bdb9218.png",
+          "name": "hf_20260410_030048_5d9a2b53-4a8c-4459-9ac7-6f020bdb9218",
+          "alt": "",
+          "srcset": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030048_5d9a2b53-4a8c-4459-9ac7-6f020bdb9218.png 1024w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030048_5d9a2b53-4a8c-4459-9ac7-6f020bdb9218-300x300.png 300w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030048_5d9a2b53-4a8c-4459-9ac7-6f020bdb9218-150x150.png 150w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030048_5d9a2b53-4a8c-4459-9ac7-6f020bdb9218-768x768.png 768w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030048_5d9a2b53-4a8c-4459-9ac7-6f020bdb9218-600x600.png 600w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030048_5d9a2b53-4a8c-4459-9ac7-6f020bdb9218-100x100.png 100w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px",
+          "thumbnail": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_030048_5d9a2b53-4a8c-4459-9ac7-6f020bdb9218-300x300.png"
+        }
+      ],
+      "attributes": [],
+      "default_attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>99.95</bdi></span>",
+      "related_ids": [
+        73,
+        79,
+        484,
+        478,
+        83
+      ],
+      "meta_data": [
+        {
+          "id": 483,
+          "key": "_wpas_done_all",
+          "value": "1"
+        },
+        {
+          "id": 568,
+          "key": "_last_editor_used_jetpack",
+          "value": "classic-editor"
+        },
+        {
+          "id": 599,
+          "key": "_product_addons",
+          "value": []
+        },
+        {
+          "id": 600,
+          "key": "_product_addons_exclude_global",
+          "value": "0"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": false,
+      "post_password": "",
+      "global_unique_id": "",
+      "exclude_global_add_ons": [],
+      "addons": [],
+      "jetpack_likes_enabled": true,
+      "jetpack_sharing_enabled": true,
+      "product_variations": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/82",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    "variations": []
+  },
+  {
+    "product": {
+      "id": 81,
+      "name": "DSIP 10MG",
+      "slug": "dsip-10mg",
+      "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/dsip-10mg/",
+      "date_created": "2026-04-12T12:14:07",
+      "date_created_gmt": "2026-04-12T02:14:07",
+      "date_modified": "2026-05-10T00:00:23",
+      "date_modified_gmt": "2026-05-09T14:00:23",
+      "type": "simple",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Delta Sleep-Inducing Peptide (DSIP) 10mg - a neuropeptide with diverse physiological research applications. 99%+ purity, lyophilised.</p>\n<h4>Specifications</h4>\n<table>\n<tbody>\n<tr>\n<td><strong>CAS Number</strong></td>\n<td>62568-57-4</td>\n</tr>\n<tr>\n<td><strong>Appearance</strong></td>\n<td>White lyophilised powder</td>\n</tr>\n<tr>\n<td><strong>Molecular Weight</strong></td>\n<td>~848.9 g/mol</td>\n</tr>\n<tr>\n<td><strong>Solubility</strong></td>\n<td>Sterile H2O</td>\n</tr>\n<tr>\n<td><strong>Storage</strong></td>\n<td>Keep dry at 2-8 C; once reconstituted, refrigerate and use within 30 days</td>\n</tr>\n</tbody>\n</table>\n",
+      "short_description": "<p>Delta Sleep-Inducing Peptide (DSIP) 10mg &#8211; a neuropeptide with diverse physiological research applications. 99%+ purity, lyophilised.</p>\n",
+      "sku": "dsip",
+      "price": "59.95",
+      "regular_price": "59.95",
+      "sale_price": "53.96",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": "2026-05-10T00:00:00",
+      "date_on_sale_to_gmt": "2026-05-09T14:00:00",
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 3,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": true,
+      "stock_quantity": 6,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "<p>Used solely for in vitro experiments and cannot be used in clinical trials involving humans, administered to humans as part of an experiment or investigation, or supplied to another party for human investigational use.</p>\n",
+      "categories": [
+        {
+          "id": 1376,
+          "name": "Peptides",
+          "slug": "peptides"
+        }
+      ],
+      "brands": [],
+      "tags": [],
+      "images": [
+        {
+          "id": 55,
+          "date_created": "2026-04-11T22:29:54",
+          "date_created_gmt": "2026-04-11T02:29:54",
+          "date_modified": "2026-04-11T22:29:54",
+          "date_modified_gmt": "2026-04-11T02:29:54",
+          "src": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025623_07c905ed-8b2a-4e25-8fce-fee3a6837319.png",
+          "name": "hf_20260410_025623_07c905ed-8b2a-4e25-8fce-fee3a6837319",
+          "alt": "",
+          "srcset": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025623_07c905ed-8b2a-4e25-8fce-fee3a6837319.png 1024w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025623_07c905ed-8b2a-4e25-8fce-fee3a6837319-300x300.png 300w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025623_07c905ed-8b2a-4e25-8fce-fee3a6837319-150x150.png 150w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025623_07c905ed-8b2a-4e25-8fce-fee3a6837319-768x768.png 768w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025623_07c905ed-8b2a-4e25-8fce-fee3a6837319-600x600.png 600w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025623_07c905ed-8b2a-4e25-8fce-fee3a6837319-100x100.png 100w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px",
+          "thumbnail": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025623_07c905ed-8b2a-4e25-8fce-fee3a6837319-300x300.png"
+        }
+      ],
+      "attributes": [],
+      "default_attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>59.95</bdi></span>",
+      "related_ids": [
+        79,
+        82,
+        84,
+        76,
+        78
+      ],
+      "meta_data": [
+        {
+          "id": 462,
+          "key": "_wpas_done_all",
+          "value": "1"
+        },
+        {
+          "id": 570,
+          "key": "_last_editor_used_jetpack",
+          "value": "classic-editor"
+        },
+        {
+          "id": 603,
+          "key": "_product_addons",
+          "value": []
+        },
+        {
+          "id": 604,
+          "key": "_product_addons_exclude_global",
+          "value": "0"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": false,
+      "post_password": "",
+      "global_unique_id": "",
+      "exclude_global_add_ons": [],
+      "addons": [],
+      "jetpack_likes_enabled": true,
+      "jetpack_sharing_enabled": true,
+      "product_variations": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/81",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    "variations": []
+  },
+  {
+    "product": {
+      "id": 80,
+      "name": "Semax 10MG",
+      "slug": "semax-10mg",
+      "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/semax-10mg/",
+      "date_created": "2026-04-12T12:14:07",
+      "date_created_gmt": "2026-04-12T02:14:07",
+      "date_modified": "2026-05-10T00:00:23",
+      "date_modified_gmt": "2026-05-09T14:00:23",
+      "type": "simple",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Semax 10mg - a synthetic peptide based on ACTH (4-10) fragment. Research-grade, lyophilised, 99%+ purity verified by HPLC.</p>\n<h4>Specifications</h4>\n<table>\n<tbody>\n<tr>\n<td><strong>CAS Number</strong></td>\n<td>80714-61-0</td>\n</tr>\n<tr>\n<td><strong>Appearance</strong></td>\n<td>White lyophilised powder</td>\n</tr>\n<tr>\n<td><strong>Molecular Weight</strong></td>\n<td>~708.9 g/mol</td>\n</tr>\n<tr>\n<td><strong>Solubility</strong></td>\n<td>Sterile H2O</td>\n</tr>\n<tr>\n<td><strong>Storage</strong></td>\n<td>Keep dry at 2-8 C; once reconstituted, refrigerate and use within 30 days</td>\n</tr>\n</tbody>\n</table>\n",
+      "short_description": "<p>Semax 10mg &#8211; a synthetic peptide based on ACTH (4-10) fragment. Research-grade, lyophilised, 99%+ purity verified by HPLC.</p>\n",
+      "sku": "semax",
+      "price": "69.95",
+      "regular_price": "69.95",
+      "sale_price": "62.96",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": "2026-05-10T00:00:00",
+      "date_on_sale_to_gmt": "2026-05-09T14:00:00",
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 2,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": true,
+      "stock_quantity": 7,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "<p>Used solely for in vitro experiments and cannot be used in clinical trials involving humans, administered to humans as part of an experiment or investigation, or supplied to another party for human investigational use.</p>\n",
+      "categories": [
+        {
+          "id": 1376,
+          "name": "Peptides",
+          "slug": "peptides"
+        }
+      ],
+      "brands": [],
+      "tags": [],
+      "images": [
+        {
+          "id": 56,
+          "date_created": "2026-04-11T22:30:13",
+          "date_created_gmt": "2026-04-11T02:30:13",
+          "date_modified": "2026-04-12T22:22:43",
+          "date_modified_gmt": "2026-04-12T02:22:43",
+          "src": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025505_384e819a-09a7-482b-82e8-507bb576e997.png",
+          "name": "hf_20260410_025505_384e819a-09a7-482b-82e8-507bb576e997",
+          "alt": "",
+          "srcset": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025505_384e819a-09a7-482b-82e8-507bb576e997.png 1024w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025505_384e819a-09a7-482b-82e8-507bb576e997-300x300.png 300w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025505_384e819a-09a7-482b-82e8-507bb576e997-150x150.png 150w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025505_384e819a-09a7-482b-82e8-507bb576e997-768x768.png 768w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025505_384e819a-09a7-482b-82e8-507bb576e997-600x600.png 600w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025505_384e819a-09a7-482b-82e8-507bb576e997-100x100.png 100w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px",
+          "thumbnail": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025505_384e819a-09a7-482b-82e8-507bb576e997-300x300.png"
+        }
+      ],
+      "attributes": [],
+      "default_attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>69.95</bdi></span>",
+      "related_ids": [
+        73,
+        83,
+        480,
+        82,
+        79
+      ],
+      "meta_data": [
+        {
+          "id": 441,
+          "key": "_wpas_done_all",
+          "value": "1"
+        },
+        {
+          "id": 572,
+          "key": "_last_editor_used_jetpack",
+          "value": "classic-editor"
+        },
+        {
+          "id": 607,
+          "key": "_product_addons",
+          "value": []
+        },
+        {
+          "id": 608,
+          "key": "_product_addons_exclude_global",
+          "value": "0"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": false,
+      "post_password": "",
+      "global_unique_id": "",
+      "exclude_global_add_ons": [],
+      "addons": [],
+      "jetpack_likes_enabled": true,
+      "jetpack_sharing_enabled": true,
+      "product_variations": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/80",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    "variations": []
+  },
+  {
+    "product": {
+      "id": 79,
+      "name": "Selank 10MG",
+      "slug": "selank-10mg",
+      "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/selank-10mg/",
+      "date_created": "2026-04-12T12:14:07",
+      "date_created_gmt": "2026-04-12T02:14:07",
+      "date_modified": "2026-05-10T00:00:23",
+      "date_modified_gmt": "2026-05-09T14:00:23",
+      "type": "simple",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Selank 10mg - a synthetic heptapeptide analogue of the endogenous tetrapeptide tuftsin. Research-grade, lyophilised, 99%+ purity.</p>\n<h4>Specifications</h4>\n<table>\n<tbody>\n<tr>\n<td><strong>CAS Number</strong></td>\n<td>129954-34-3</td>\n</tr>\n<tr>\n<td><strong>Appearance</strong></td>\n<td>White lyophilised powder</td>\n</tr>\n<tr>\n<td><strong>Molecular Weight</strong></td>\n<td>~751.9 g/mol</td>\n</tr>\n<tr>\n<td><strong>Solubility</strong></td>\n<td>Sterile H2O</td>\n</tr>\n<tr>\n<td><strong>Storage</strong></td>\n<td>Keep dry at 2-8 C; once reconstituted, refrigerate and use within 30 days</td>\n</tr>\n</tbody>\n</table>\n",
+      "short_description": "<p>Selank 10mg &#8211; a synthetic heptapeptide analogue of the endogenous tetrapeptide tuftsin. Research-grade, lyophilised, 99%+ purity.</p>\n",
+      "sku": "selank",
+      "price": "69.95",
+      "regular_price": "69.95",
+      "sale_price": "62.96",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": "2026-05-10T00:00:00",
+      "date_on_sale_to_gmt": "2026-05-09T14:00:00",
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 1,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": true,
+      "stock_quantity": 8,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "<p>Used solely for in vitro experiments and cannot be used in clinical trials involving humans, administered to humans as part of an experiment or investigation, or supplied to another party for human investigational use.</p>\n",
+      "categories": [
+        {
+          "id": 1376,
+          "name": "Peptides",
+          "slug": "peptides"
+        }
+      ],
+      "brands": [],
+      "tags": [],
+      "images": [
+        {
+          "id": 57,
+          "date_created": "2026-04-11T22:30:36",
+          "date_created_gmt": "2026-04-11T02:30:36",
+          "date_modified": "2026-04-11T22:30:36",
+          "date_modified_gmt": "2026-04-11T02:30:36",
+          "src": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025253_7f73971c-5944-49de-baf1-5f64c63e5709.png",
+          "name": "hf_20260410_025253_7f73971c-5944-49de-baf1-5f64c63e5709",
+          "alt": "",
+          "srcset": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025253_7f73971c-5944-49de-baf1-5f64c63e5709.png 1024w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025253_7f73971c-5944-49de-baf1-5f64c63e5709-300x300.png 300w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025253_7f73971c-5944-49de-baf1-5f64c63e5709-150x150.png 150w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025253_7f73971c-5944-49de-baf1-5f64c63e5709-768x768.png 768w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025253_7f73971c-5944-49de-baf1-5f64c63e5709-600x600.png 600w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025253_7f73971c-5944-49de-baf1-5f64c63e5709-100x100.png 100w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px",
+          "thumbnail": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_025253_7f73971c-5944-49de-baf1-5f64c63e5709-300x300.png"
+        }
+      ],
+      "attributes": [],
+      "default_attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>69.95</bdi></span>",
+      "related_ids": [
+        478,
+        76,
+        484,
+        78,
+        73
+      ],
+      "meta_data": [
+        {
+          "id": 419,
+          "key": "_wpas_done_all",
+          "value": "1"
+        },
+        {
+          "id": 574,
+          "key": "_last_editor_used_jetpack",
+          "value": "classic-editor"
+        },
+        {
+          "id": 611,
+          "key": "_product_addons",
+          "value": []
+        },
+        {
+          "id": 612,
+          "key": "_product_addons_exclude_global",
+          "value": "0"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": false,
+      "post_password": "",
+      "global_unique_id": "",
+      "exclude_global_add_ons": [],
+      "addons": [],
+      "jetpack_likes_enabled": true,
+      "jetpack_sharing_enabled": true,
+      "product_variations": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/79",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    "variations": []
+  },
+  {
+    "product": {
+      "id": 78,
+      "name": "NAD 500MG",
+      "slug": "nad-500mg",
+      "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/nad-500mg/",
+      "date_created": "2026-04-12T12:14:07",
+      "date_created_gmt": "2026-04-12T02:14:07",
+      "date_modified": "2026-05-20T14:52:22",
+      "date_modified_gmt": "2026-05-20T04:52:22",
+      "type": "simple",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Nicotinamide Adenine Dinucleotide (NAD+) 500mg – a coenzyme essential to cellular metabolism research. 99%+ purity.</p>\n<h4>Technical Specifications</h4>\n<table>\n<tr>\n<td><strong>CAS Number</strong></td>\n<td>53-84-9</td>\n</tr>\n<tr>\n<td><strong>Molecular Weight</strong></td>\n<td>663.43 g/mol</td>\n</tr>\n<tr>\n<td><strong>Appearance</strong></td>\n<td>White lyophilised powder</td>\n</tr>\n<tr>\n<td><strong>Solubility</strong></td>\n<td>Sterile H2O</td>\n</tr>\n<tr>\n<td><strong>Storage</strong></td>\n<td>Keep dry at 2-8 C; protect from light</td>\n</tr>\n</table>\n",
+      "short_description": "<p>Nicotinamide Adenine Dinucleotide (NAD+) 500mg – a coenzyme essential to cellular metabolism research. 99%+ purity.</p>\n",
+      "sku": "nad-500mg",
+      "price": "99.95",
+      "regular_price": "99.95",
+      "sale_price": "89.96",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": "2026-05-10T00:00:00",
+      "date_on_sale_to_gmt": "2026-05-09T14:00:00",
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 5,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": true,
+      "stock_quantity": 3,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "<p>Used solely for in vitro experiments and cannot be used in clinical trials involving humans, administered to humans as part of an experiment or investigation, or supplied to another party for human investigational use.</p>\n",
+      "categories": [
+        {
+          "id": 1376,
+          "name": "Peptides",
+          "slug": "peptides"
+        }
+      ],
+      "brands": [],
+      "tags": [],
+      "images": [
+        {
+          "id": 58,
+          "date_created": "2026-04-11T22:30:48",
+          "date_created_gmt": "2026-04-11T02:30:48",
+          "date_modified": "2026-04-11T22:30:48",
+          "date_modified_gmt": "2026-04-11T02:30:48",
+          "src": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_024552_1a006567-96c3-425c-96cb-1dbfdc4a3396.png",
+          "name": "hf_20260410_024552_1a006567-96c3-425c-96cb-1dbfdc4a3396",
+          "alt": "",
+          "srcset": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_024552_1a006567-96c3-425c-96cb-1dbfdc4a3396.png 1024w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_024552_1a006567-96c3-425c-96cb-1dbfdc4a3396-300x300.png 300w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_024552_1a006567-96c3-425c-96cb-1dbfdc4a3396-150x150.png 150w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_024552_1a006567-96c3-425c-96cb-1dbfdc4a3396-768x768.png 768w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_024552_1a006567-96c3-425c-96cb-1dbfdc4a3396-600x600.png 600w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_024552_1a006567-96c3-425c-96cb-1dbfdc4a3396-100x100.png 100w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px",
+          "thumbnail": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_024552_1a006567-96c3-425c-96cb-1dbfdc4a3396-300x300.png"
+        }
+      ],
+      "attributes": [
+        {
+          "id": 0,
+          "name": "CAS Number",
+          "slug": "CAS Number",
+          "position": 0,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "53-84-9"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Molecular Weight",
+          "slug": "Molecular Weight",
+          "position": 1,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "663.43 g/mol"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Appearance",
+          "slug": "Appearance",
+          "position": 2,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "White lyophilised powder"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Solubility",
+          "slug": "Solubility",
+          "position": 3,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "Sterile H2O"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Storage",
+          "slug": "Storage",
+          "position": 4,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "Keep dry at 2-8 C; protect from light"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>99.95</bdi></span>",
+      "related_ids": [
+        79,
+        80,
+        73,
+        484,
+        83
+      ],
+      "meta_data": [
+        {
+          "id": 398,
+          "key": "_wpas_done_all",
+          "value": "1"
+        },
+        {
+          "id": 576,
+          "key": "_last_editor_used_jetpack",
+          "value": "classic-editor"
+        },
+        {
+          "id": 615,
+          "key": "_product_addons",
+          "value": []
+        },
+        {
+          "id": 616,
+          "key": "_product_addons_exclude_global",
+          "value": "0"
+        },
+        {
+          "id": 3120,
+          "key": "_wpcom_is_markdown",
+          "value": "1"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": false,
+      "post_password": "",
+      "global_unique_id": "",
+      "exclude_global_add_ons": [],
+      "addons": [],
+      "jetpack_likes_enabled": true,
+      "jetpack_sharing_enabled": true,
+      "product_variations": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/78",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    "variations": []
+  },
+  {
+    "product": {
+      "id": 77,
+      "name": "BAC Water",
+      "slug": "bac-water",
+      "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/bac-water/",
+      "date_created": "2026-04-12T12:14:07",
+      "date_created_gmt": "2026-04-12T02:14:07",
+      "date_modified": "2026-05-20T14:53:42",
+      "date_modified_gmt": "2026-05-20T04:53:42",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Bacteriostatic Water 3mL – sterile water containing 0.9% benzyl alcohol. Essential for reconstituting lyophilised peptide research compounds.</p>\n<h4>Technical Specifications</h4>\n<table>\n<tbody>\n<tr>\n<td><strong>Volume</strong></td>\n<td>3 mL per vial</td>\n</tr>\n<tr>\n<td><strong>Benzyl Alcohol</strong></td>\n<td>0.9% v/v</td>\n</tr>\n<tr>\n<td><strong>Appearance</strong></td>\n<td>Clear, colourless liquid</td>\n</tr>\n<tr>\n<td><strong>Sterility</strong></td>\n<td>Sterile filtered</td>\n</tr>\n<tr>\n<td><strong>Storage</strong></td>\n<td>Store at room temperature; refrigerate after opening</td>\n</tr>\n</tbody>\n</table>\n",
+      "short_description": "<p>Bacteriostatic Water 3mL – sterile water containing 0.9% benzyl alcohol. Essential for reconstituting lyophilised peptide research compounds.</p>\n",
+      "sku": "bac-water",
+      "price": "8.95",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 42,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "<p>For laboratory reconstitution use only. Not for human injection.</p>\n",
+      "categories": [
+        {
+          "id": 1377,
+          "name": "Accessories",
+          "slug": "accessories"
+        }
+      ],
+      "brands": [],
+      "tags": [],
+      "images": [
+        {
+          "id": 97,
+          "date_created": "2026-04-14T04:39:18",
+          "date_created_gmt": "2026-04-13T08:39:18",
+          "date_modified": "2026-04-14T04:39:18",
+          "date_modified_gmt": "2026-04-13T08:39:18",
+          "src": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/photo_2026-04-13_10-38-38.jpg",
+          "name": "photo_2026-04-13_10-38-38",
+          "alt": "",
+          "srcset": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/photo_2026-04-13_10-38-38.jpg 1280w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/photo_2026-04-13_10-38-38-300x300.jpg 300w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/photo_2026-04-13_10-38-38-1024x1024.jpg 1024w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/photo_2026-04-13_10-38-38-150x150.jpg 150w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/photo_2026-04-13_10-38-38-768x768.jpg 768w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/photo_2026-04-13_10-38-38-600x600.jpg 600w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/photo_2026-04-13_10-38-38-100x100.jpg 100w",
+          "sizes": "(max-width: 1280px) 100vw, 1280px",
+          "thumbnail": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/photo_2026-04-13_10-38-38-300x300.jpg"
+        }
+      ],
+      "attributes": [
+        {
+          "id": 0,
+          "name": "Size",
+          "slug": "Size",
+          "position": 0,
+          "visible": true,
+          "variation": true,
+          "options": [
+            "3mL",
+            "10mL"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Benzyl Alcohol",
+          "slug": "Benzyl Alcohol",
+          "position": 1,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "0.9% v/v"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Appearance",
+          "slug": "Appearance",
+          "position": 2,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "Clear, colourless liquid"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Sterility",
+          "slug": "Sterility",
+          "position": 3,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "Sterile filtered"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Storage",
+          "slug": "Storage",
+          "position": 4,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "Store at room temperature; refrigerate after opening"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        152,
+        153
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\" aria-hidden=\"true\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>8.95</bdi></span> <span aria-hidden=\"true\">&ndash;</span> <span class=\"woocommerce-Price-amount amount\" aria-hidden=\"true\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>17.95</bdi></span><span class=\"screen-reader-text\">Price range: &#36;8.95 through &#36;17.95</span>",
+      "related_ids": [],
+      "meta_data": [
+        {
+          "id": 377,
+          "key": "_wpas_done_all",
+          "value": "1"
+        },
+        {
+          "id": 578,
+          "key": "_last_editor_used_jetpack",
+          "value": "classic-editor"
+        },
+        {
+          "id": 658,
+          "key": "_product_addons",
+          "value": []
+        },
+        {
+          "id": 659,
+          "key": "_product_addons_exclude_global",
+          "value": "0"
+        },
+        {
+          "id": 673,
+          "key": "_wpcom_is_markdown",
+          "value": "1"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "exclude_global_add_ons": [],
+      "addons": [],
+      "jetpack_likes_enabled": true,
+      "jetpack_sharing_enabled": true,
+      "product_variations": [
+        {
+          "id": 152,
+          "on_sale": false,
+          "regular_price": 8.95,
+          "sale_price": 0,
+          "sku": "bac-water",
+          "quantity": "",
+          "stock": 0,
+          "attributes": [
+            {
+              "name": "Size",
+              "slug": "size",
+              "option": "3mL"
+            }
+          ]
+        },
+        {
+          "id": 153,
+          "on_sale": false,
+          "regular_price": 17.95,
+          "sale_price": 0,
+          "sku": "bac-water",
+          "quantity": 8,
+          "stock": 8,
+          "attributes": [
+            {
+              "name": "Size",
+              "slug": "size",
+              "option": "10mL"
+            }
+          ]
+        }
+      ],
+      "_links": {
+        "self": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/77",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    "variations": [
+      {
+        "id": 153,
+        "type": "variation",
+        "date_created": "2026-04-14T20:00:16",
+        "date_created_gmt": "2026-04-14T10:00:16",
+        "date_modified": "2026-05-20T14:53:42",
+        "date_modified_gmt": "2026-05-20T04:53:42",
+        "description": "",
+        "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/bac-water/?attribute_size=10mL",
+        "sku": "bac-water",
+        "global_unique_id": "",
+        "price": "17.95",
+        "regular_price": "17.95",
+        "sale_price": "",
+        "date_on_sale_from": null,
+        "date_on_sale_from_gmt": null,
+        "date_on_sale_to": null,
+        "date_on_sale_to_gmt": null,
+        "on_sale": false,
+        "status": "publish",
+        "purchasable": true,
+        "virtual": false,
+        "downloadable": false,
+        "downloads": [],
+        "download_limit": -1,
+        "download_expiry": -1,
+        "tax_status": "taxable",
+        "tax_class": "",
+        "manage_stock": true,
+        "stock_quantity": 8,
+        "stock_status": "instock",
+        "backorders": "no",
+        "backorders_allowed": false,
+        "backordered": false,
+        "low_stock_amount": null,
+        "weight": "",
+        "dimensions": {
+          "length": "",
+          "width": "",
+          "height": ""
+        },
+        "shipping_class": "",
+        "shipping_class_id": 0,
+        "image": {
+          "id": 97,
+          "date_created": "2026-04-14T04:39:18",
+          "date_created_gmt": "2026-04-13T08:39:18",
+          "date_modified": "2026-04-14T04:39:18",
+          "date_modified_gmt": "2026-04-13T08:39:18",
+          "src": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/photo_2026-04-13_10-38-38.jpg",
+          "name": "photo_2026-04-13_10-38-38",
+          "alt": ""
+        },
+        "attributes": [
+          {
+            "id": 0,
+            "name": "Size",
+            "slug": "size",
+            "option": "10mL"
+          }
+        ],
+        "menu_order": 0,
+        "meta_data": [],
+        "name": "10mL",
+        "parent_id": 77,
+        "product_variations": [],
+        "_links": {
+          "self": [
+            {
+              "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/77/variations/153",
+              "targetHints": {
+                "allow": [
+                  "GET",
+                  "POST",
+                  "PUT",
+                  "PATCH",
+                  "DELETE"
+                ]
+              }
+            }
+          ],
+          "collection": [
+            {
+              "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/77/variations"
+            }
+          ],
+          "up": [
+            {
+              "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/77"
+            }
+          ]
+        }
+      },
+      {
+        "id": 152,
+        "type": "variation",
+        "date_created": "2026-04-14T20:00:14",
+        "date_created_gmt": "2026-04-14T10:00:14",
+        "date_modified": "2026-05-07T17:26:47",
+        "date_modified_gmt": "2026-05-07T07:26:47",
+        "description": "",
+        "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/bac-water/?attribute_size=3mL",
+        "sku": "bac-water",
+        "global_unique_id": "",
+        "price": "8.95",
+        "regular_price": "8.95",
+        "sale_price": "",
+        "date_on_sale_from": null,
+        "date_on_sale_from_gmt": null,
+        "date_on_sale_to": null,
+        "date_on_sale_to_gmt": null,
+        "on_sale": false,
+        "status": "publish",
+        "purchasable": true,
+        "virtual": false,
+        "downloadable": false,
+        "downloads": [],
+        "download_limit": -1,
+        "download_expiry": -1,
+        "tax_status": "taxable",
+        "tax_class": "",
+        "manage_stock": true,
+        "stock_quantity": 0,
+        "stock_status": "outofstock",
+        "backorders": "no",
+        "backorders_allowed": false,
+        "backordered": false,
+        "low_stock_amount": null,
+        "weight": "",
+        "dimensions": {
+          "length": "",
+          "width": "",
+          "height": ""
+        },
+        "shipping_class": "",
+        "shipping_class_id": 0,
+        "image": {
+          "id": 97,
+          "date_created": "2026-04-14T04:39:18",
+          "date_created_gmt": "2026-04-13T08:39:18",
+          "date_modified": "2026-04-14T04:39:18",
+          "date_modified_gmt": "2026-04-13T08:39:18",
+          "src": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/photo_2026-04-13_10-38-38.jpg",
+          "name": "photo_2026-04-13_10-38-38",
+          "alt": ""
+        },
+        "attributes": [
+          {
+            "id": 0,
+            "name": "Size",
+            "slug": "size",
+            "option": "3mL"
+          }
+        ],
+        "menu_order": 0,
+        "meta_data": [],
+        "name": "3mL",
+        "parent_id": 77,
+        "product_variations": [],
+        "_links": {
+          "self": [
+            {
+              "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/77/variations/152",
+              "targetHints": {
+                "allow": [
+                  "GET",
+                  "POST",
+                  "PUT",
+                  "PATCH",
+                  "DELETE"
+                ]
+              }
+            }
+          ],
+          "collection": [
+            {
+              "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/77/variations"
+            }
+          ],
+          "up": [
+            {
+              "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/77"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "product": {
+      "id": 76,
+      "name": "MELANOTAN 2 10MG",
+      "slug": "melanotan-2-10mg",
+      "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/melanotan-2-10mg/",
+      "date_created": "2026-04-12T12:14:07",
+      "date_created_gmt": "2026-04-12T02:14:07",
+      "date_modified": "2026-05-10T15:29:20",
+      "date_modified_gmt": "2026-05-10T05:29:20",
+      "type": "simple",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Melanotan II 10mg – a synthetic analogue of alpha-melanocyte-stimulating hormone (a-MSH). Research-grade, lyophilised, 99%+ purity.</p>\n<h4>Technical Specifications</h4>\n<table>\n<tr>\n<td><strong>CAS Number</strong></td>\n<td>121062-08-6</td>\n</tr>\n<tr>\n<td><strong>Molecular Weight</strong></td>\n<td>~1024.2 g/mol</td>\n</tr>\n<tr>\n<td><strong>Appearance</strong></td>\n<td>White lyophilised powder</td>\n</tr>\n<tr>\n<td><strong>Solubility</strong></td>\n<td>Sterile H2O</td>\n</tr>\n<tr>\n<td><strong>Storage</strong></td>\n<td>Keep dry at 2-8 C; once reconstituted, refrigerate and use within 30 days</td>\n</tr>\n</table>\n",
+      "short_description": "<p>Melanotan II 10mg – a synthetic analogue of alpha-melanocyte-stimulating hormone (a-MSH). Research-grade, lyophilised, 99%+ purity.</p>\n",
+      "sku": "melanotan-2",
+      "price": "69.95",
+      "regular_price": "69.95",
+      "sale_price": "62.96",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": "2026-05-10T00:00:00",
+      "date_on_sale_to_gmt": "2026-05-09T14:00:00",
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": true,
+      "stock_quantity": 0,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "<p>For research use only. Not for human injection.</p>\n",
+      "categories": [
+        {
+          "id": 1376,
+          "name": "Peptides",
+          "slug": "peptides"
+        }
+      ],
+      "brands": [],
+      "tags": [],
+      "images": [
+        {
+          "id": 60,
+          "date_created": "2026-04-11T22:31:22",
+          "date_created_gmt": "2026-04-11T02:31:22",
+          "date_modified": "2026-04-11T22:31:22",
+          "date_modified_gmt": "2026-04-11T02:31:22",
+          "src": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_020548_30239a1f-a930-4651-9da5-f7cb0c09e6a4.png",
+          "name": "hf_20260410_020548_30239a1f-a930-4651-9da5-f7cb0c09e6a4",
+          "alt": "",
+          "srcset": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_020548_30239a1f-a930-4651-9da5-f7cb0c09e6a4.png 1024w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_020548_30239a1f-a930-4651-9da5-f7cb0c09e6a4-300x300.png 300w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_020548_30239a1f-a930-4651-9da5-f7cb0c09e6a4-150x150.png 150w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_020548_30239a1f-a930-4651-9da5-f7cb0c09e6a4-768x768.png 768w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_020548_30239a1f-a930-4651-9da5-f7cb0c09e6a4-600x600.png 600w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_020548_30239a1f-a930-4651-9da5-f7cb0c09e6a4-100x100.png 100w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px",
+          "thumbnail": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_020548_30239a1f-a930-4651-9da5-f7cb0c09e6a4-300x300.png"
+        }
+      ],
+      "attributes": [
+        {
+          "id": 0,
+          "name": "CAS Number",
+          "slug": "CAS Number",
+          "position": 0,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "121062-08-6"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Molecular Weight",
+          "slug": "Molecular Weight",
+          "position": 1,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "~1024.2 g/mol"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Appearance",
+          "slug": "Appearance",
+          "position": 2,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "White lyophilised powder"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Solubility",
+          "slug": "Solubility",
+          "position": 3,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "Sterile H2O"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Storage",
+          "slug": "Storage",
+          "position": 4,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "Keep dry at 2-8 C; once reconstituted",
+            "refrigerate and use within 30 days"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>69.95</bdi></span>",
+      "related_ids": [
+        484,
+        84,
+        82,
+        480,
+        80
+      ],
+      "meta_data": [
+        {
+          "id": 356,
+          "key": "_wpas_done_all",
+          "value": "1"
+        },
+        {
+          "id": 580,
+          "key": "_last_editor_used_jetpack",
+          "value": "classic-editor"
+        },
+        {
+          "id": 621,
+          "key": "_product_addons",
+          "value": []
+        },
+        {
+          "id": 622,
+          "key": "_product_addons_exclude_global",
+          "value": "0"
+        }
+      ],
+      "stock_status": "outofstock",
+      "has_options": false,
+      "post_password": "",
+      "global_unique_id": "",
+      "exclude_global_add_ons": [],
+      "addons": [],
+      "jetpack_likes_enabled": true,
+      "jetpack_sharing_enabled": true,
+      "product_variations": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/76",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    "variations": []
+  },
+  {
+    "product": {
+      "id": 74,
+      "name": "BPC-157 + TB-500 BLEND 10MG",
+      "slug": "bpc-157-tb-500-blend-10mg",
+      "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/bpc-157-tb-500-blend-10mg/",
+      "date_created": "2026-04-12T12:14:07",
+      "date_created_gmt": "2026-04-12T02:14:07",
+      "date_modified": "2026-05-18T19:52:10",
+      "date_modified_gmt": "2026-05-18T09:52:10",
+      "type": "simple",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>BPC-157 and TB-500 combined in a research-grade lyophilised blend. Both peptides verified at 99%+ purity by HPLC and mass spectrometry.</p>\n<h4>Technical Specifications</h4>\n<table>\n<tr>\n<td><strong>CAS Number</strong></td>\n<td>BPC-157 (137525-51-0) / TB-500 (77591-33-4)</td>\n</tr>\n<tr>\n<td><strong>Appearance</strong></td>\n<td>White/off-white lyophilised blend</td>\n</tr>\n<tr>\n<td><strong>Solubility</strong></td>\n<td>Sterile H2O</td>\n</tr>\n<tr>\n<td><strong>Storage</strong></td>\n<td>Keep dry at 2-8 C; once reconstituted, refrigerate and use within 30 days</td>\n</tr>\n</table>\n",
+      "short_description": "<p>BPC-157 and TB-500 combined in a research-grade lyophilised blend. Both peptides verified at 99%+ purity by HPLC and mass spectrometry.</p>\n",
+      "sku": "bpc-157-tb-500",
+      "price": "99.95",
+      "regular_price": "99.95",
+      "sale_price": "89.96",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": "2026-05-10T00:00:00",
+      "date_on_sale_to_gmt": "2026-05-09T14:00:00",
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 14,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": true,
+      "stock_quantity": 15,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "<p>Used solely for in vitro experiments and cannot be used in clinical trials involving humans, administered to humans as part of an experiment or investigation, or supplied to another party for human investigational use.</p>\n",
+      "categories": [
+        {
+          "id": 1375,
+          "name": "Peptide Blends",
+          "slug": "peptide-blends"
+        }
+      ],
+      "brands": [],
+      "tags": [],
+      "images": [
+        {
+          "id": 89,
+          "date_created": "2026-04-12T22:24:41",
+          "date_created_gmt": "2026-04-12T02:24:41",
+          "date_modified": "2026-04-12T22:24:41",
+          "date_modified_gmt": "2026-04-12T02:24:41",
+          "src": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/BPC.png",
+          "name": "BPC",
+          "alt": "",
+          "srcset": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/BPC.png 1024w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/BPC-300x300.png 300w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/BPC-150x150.png 150w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/BPC-768x768.png 768w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/BPC-600x600.png 600w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/BPC-100x100.png 100w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px",
+          "thumbnail": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/BPC-300x300.png"
+        }
+      ],
+      "attributes": [
+        {
+          "id": 0,
+          "name": "CAS Number",
+          "slug": "CAS Number",
+          "position": 0,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "BPC-157 (137525-51-0) / TB-500 (77591-33-4)"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Appearance",
+          "slug": "Appearance",
+          "position": 1,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "White/off-white lyophilised blend"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Solubility",
+          "slug": "Solubility",
+          "position": 2,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "Sterile H2O"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Storage",
+          "slug": "Storage",
+          "position": 3,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "Keep dry at 2-8 C; once reconstituted",
+            "refrigerate and use within 30 days"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>99.95</bdi></span>",
+      "related_ids": [
+        72
+      ],
+      "meta_data": [
+        {
+          "id": 314,
+          "key": "_wpas_done_all",
+          "value": "1"
+        },
+        {
+          "id": 584,
+          "key": "_last_editor_used_jetpack",
+          "value": "classic-editor"
+        },
+        {
+          "id": 629,
+          "key": "_product_addons",
+          "value": []
+        },
+        {
+          "id": 630,
+          "key": "_product_addons_exclude_global",
+          "value": "0"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": false,
+      "post_password": "",
+      "global_unique_id": "",
+      "exclude_global_add_ons": [],
+      "addons": [],
+      "jetpack_likes_enabled": true,
+      "jetpack_sharing_enabled": true,
+      "product_variations": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/74",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    "variations": []
+  },
+  {
+    "product": {
+      "id": 73,
+      "name": "BACKORDER ETA - 16/05/26 GHK-CU 50MG",
+      "slug": "ghk-cu-50mg",
+      "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/ghk-cu-50mg/",
+      "date_created": "2026-04-12T12:14:07",
+      "date_created_gmt": "2026-04-12T02:14:07",
+      "date_modified": "2026-05-20T14:53:40",
+      "date_modified_gmt": "2026-05-20T04:53:40",
+      "type": "simple",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>GHK-Cu (Copper Tripeptide-1) 50mg – a naturally occurring copper complex with a distinctive blue lyophilised appearance. Research-grade, 99%+ purity.</p>\n<h4>Technical Specifications</h4>\n<table>\n<tbody>\n<tr>\n<td><strong>Synonyms</strong></td>\n<td>Gly-His-Lys Copper Peptide, Copper Tripeptide-1</td>\n</tr>\n<tr>\n<td><strong>CAS Number</strong></td>\n<td>89030-95-5</td>\n</tr>\n<tr>\n<td><strong>Molecular Weight</strong></td>\n<td>~340.8 g/mol</td>\n</tr>\n<tr>\n<td><strong>Chemical Formula</strong></td>\n<td>C14H24N6O4 Cu</td>\n</tr>\n<tr>\n<td><strong>Appearance</strong></td>\n<td>Blue lyophilised powder</td>\n</tr>\n<tr>\n<td><strong>Solubility</strong></td>\n<td>Sterile H2O</td>\n</tr>\n<tr>\n<td><strong>Storage</strong></td>\n<td>Store dry at 2-8 C; after reconstitution keep refrigerated and use within 30 days</td>\n</tr>\n</tbody>\n</table>\n",
+      "short_description": "<p>GHK-Cu (Copper Tripeptide-1) 50mg – a naturally occurring copper complex with a distinctive blue lyophilised appearance. Research-grade, 99%+ purity.</p>\n",
+      "sku": "ghk-cu",
+      "price": "59.95",
+      "regular_price": "59.95",
+      "sale_price": "53.96",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": "2026-05-10T00:00:00",
+      "date_on_sale_to_gmt": "2026-05-09T14:00:00",
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 34,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": true,
+      "stock_quantity": 15,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "<p>Used solely for in vitro experiments and cannot be used in clinical trials involving humans, administered to humans as part of an experiment or investigation, or supplied to another party for human investigational use.</p>\n",
+      "categories": [
+        {
+          "id": 1376,
+          "name": "Peptides",
+          "slug": "peptides"
+        }
+      ],
+      "brands": [],
+      "tags": [],
+      "images": [
+        {
+          "id": 59,
+          "date_created": "2026-04-11T22:31:06",
+          "date_created_gmt": "2026-04-11T02:31:06",
+          "date_modified": "2026-04-11T22:31:06",
+          "date_modified_gmt": "2026-04-11T02:31:06",
+          "src": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_021610_410f29a8-beb3-46b2-a2d4-a25ba87758e7.png",
+          "name": "hf_20260410_021610_410f29a8-beb3-46b2-a2d4-a25ba87758e7",
+          "alt": "",
+          "srcset": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_021610_410f29a8-beb3-46b2-a2d4-a25ba87758e7.png 1024w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_021610_410f29a8-beb3-46b2-a2d4-a25ba87758e7-300x300.png 300w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_021610_410f29a8-beb3-46b2-a2d4-a25ba87758e7-150x150.png 150w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_021610_410f29a8-beb3-46b2-a2d4-a25ba87758e7-768x768.png 768w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_021610_410f29a8-beb3-46b2-a2d4-a25ba87758e7-600x600.png 600w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_021610_410f29a8-beb3-46b2-a2d4-a25ba87758e7-100x100.png 100w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px",
+          "thumbnail": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_021610_410f29a8-beb3-46b2-a2d4-a25ba87758e7-300x300.png"
+        }
+      ],
+      "attributes": [
+        {
+          "id": 0,
+          "name": "Synonyms",
+          "slug": "Synonyms",
+          "position": 0,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "Gly-His-Lys Copper Peptide",
+            "Copper Tripeptide-1"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "CAS Number",
+          "slug": "CAS Number",
+          "position": 1,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "89030-95-5"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Molecular Weight",
+          "slug": "Molecular Weight",
+          "position": 2,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "~340.8 g/mol"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Chemical Formula",
+          "slug": "Chemical Formula",
+          "position": 3,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "C14H24N6O4 Cu"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Appearance",
+          "slug": "Appearance",
+          "position": 4,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "Blue lyophilised powder"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Solubility",
+          "slug": "Solubility",
+          "position": 5,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "Sterile H2O"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Storage",
+          "slug": "Storage",
+          "position": 6,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "Store dry at 2-8 C; after reconstitution keep refrigerated and use within 30 days"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>59.95</bdi></span>",
+      "related_ids": [
+        484,
+        79,
+        84,
+        82,
+        81
+      ],
+      "meta_data": [
+        {
+          "id": 293,
+          "key": "_wpas_done_all",
+          "value": "1"
+        },
+        {
+          "id": 586,
+          "key": "_last_editor_used_jetpack",
+          "value": "classic-editor"
+        },
+        {
+          "id": 633,
+          "key": "_product_addons",
+          "value": []
+        },
+        {
+          "id": 634,
+          "key": "_product_addons_exclude_global",
+          "value": "0"
+        },
+        {
+          "id": 671,
+          "key": "_wpcom_is_markdown",
+          "value": "1"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": false,
+      "post_password": "",
+      "global_unique_id": "",
+      "exclude_global_add_ons": [],
+      "addons": [],
+      "jetpack_likes_enabled": true,
+      "jetpack_sharing_enabled": true,
+      "product_variations": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/73",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    "variations": []
+  },
+  {
+    "product": {
+      "id": 72,
+      "name": "CJC-1295 + IPAMORELIN BLEND 10MG (NO DAC)",
+      "slug": "cjc-1295-ipamorelin-blend-10mg-no-dac",
+      "permalink": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/product/cjc-1295-ipamorelin-blend-10mg-no-dac/",
+      "date_created": "2026-04-12T12:14:06",
+      "date_created_gmt": "2026-04-12T02:14:06",
+      "date_modified": "2026-05-18T19:52:10",
+      "date_modified_gmt": "2026-05-18T09:52:10",
+      "type": "simple",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>CJC-1295 (No DAC) combined with Ipamorelin in a single lyophilised blend. Research-grade quality verified by HPLC and mass spectrometry.</p>\n<h4>Technical Specifications</h4>\n<table>\n<tr>\n<td><strong>CAS Number</strong></td>\n<td>CJC-1295 (863288-34-0) / Ipamorelin (170851-70-4)</td>\n</tr>\n<tr>\n<td><strong>Molecular Weight</strong></td>\n<td>CJC-1295 ~3367.9 g/mol / Ipamorelin ~711.8 g/mol</td>\n</tr>\n<tr>\n<td><strong>Appearance</strong></td>\n<td>White lyophilised powder</td>\n</tr>\n<tr>\n<td><strong>Solubility</strong></td>\n<td>Sterile H2O</td>\n</tr>\n<tr>\n<td><strong>Storage</strong></td>\n<td>Keep dry at 2-8 C; once reconstituted, refrigerate and use within 30 days</td>\n</tr>\n</table>\n",
+      "short_description": "<p>CJC-1295 (No DAC) combined with Ipamorelin in a single lyophilised blend. Research-grade quality verified by HPLC and mass spectrometry.</p>\n",
+      "sku": "cjc-1295-ipamorelin",
+      "price": "129.95",
+      "regular_price": "129.95",
+      "sale_price": "116.96",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": "2026-05-10T00:00:00",
+      "date_on_sale_to_gmt": "2026-05-09T14:00:00",
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 4,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": true,
+      "stock_quantity": 19,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "<p>Used solely for in vitro experiments and cannot be used in clinical trials involving humans, administered to humans as part of an experiment or investigation, or supplied to another party for human investigational use.</p>\n",
+      "categories": [
+        {
+          "id": 1375,
+          "name": "Peptide Blends",
+          "slug": "peptide-blends"
+        }
+      ],
+      "brands": [],
+      "tags": [],
+      "images": [
+        {
+          "id": 63,
+          "date_created": "2026-04-11T22:32:06",
+          "date_created_gmt": "2026-04-11T02:32:06",
+          "date_modified": "2026-04-11T22:32:06",
+          "date_modified_gmt": "2026-04-11T02:32:06",
+          "src": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_015407_18e44f34-11bd-45e0-8499-f448108ac84e.png",
+          "name": "hf_20260410_015407_18e44f34-11bd-45e0-8499-f448108ac84e",
+          "alt": "",
+          "srcset": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_015407_18e44f34-11bd-45e0-8499-f448108ac84e.png 1024w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_015407_18e44f34-11bd-45e0-8499-f448108ac84e-300x300.png 300w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_015407_18e44f34-11bd-45e0-8499-f448108ac84e-150x150.png 150w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_015407_18e44f34-11bd-45e0-8499-f448108ac84e-768x768.png 768w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_015407_18e44f34-11bd-45e0-8499-f448108ac84e-600x600.png 600w, https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_015407_18e44f34-11bd-45e0-8499-f448108ac84e-100x100.png 100w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px",
+          "thumbnail": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-content/uploads/2026/04/hf_20260410_015407_18e44f34-11bd-45e0-8499-f448108ac84e-300x300.png"
+        }
+      ],
+      "attributes": [
+        {
+          "id": 0,
+          "name": "CAS Number",
+          "slug": "CAS Number",
+          "position": 0,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "CJC-1295 (863288-34-0) / Ipamorelin (170851-70-4)"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Molecular Weight",
+          "slug": "Molecular Weight",
+          "position": 1,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "CJC-1295 ~3367.9 g/mol / Ipamorelin ~711.8 g/mol"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Appearance",
+          "slug": "Appearance",
+          "position": 2,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "White lyophilised powder"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Solubility",
+          "slug": "Solubility",
+          "position": 3,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "Sterile H2O"
+          ]
+        },
+        {
+          "id": 0,
+          "name": "Storage",
+          "slug": "Storage",
+          "position": 4,
+          "visible": true,
+          "variation": false,
+          "options": [
+            "Keep dry at 2-8 C; once reconstituted",
+            "refrigerate and use within 30 days"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>129.95</bdi></span>",
+      "related_ids": [
+        74
+      ],
+      "meta_data": [
+        {
+          "id": 272,
+          "key": "_wpas_done_all",
+          "value": "1"
+        },
+        {
+          "id": 588,
+          "key": "_last_editor_used_jetpack",
+          "value": "classic-editor"
+        },
+        {
+          "id": 637,
+          "key": "_product_addons",
+          "value": []
+        },
+        {
+          "id": 638,
+          "key": "_product_addons_exclude_global",
+          "value": "0"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": false,
+      "post_password": "",
+      "global_unique_id": "",
+      "exclude_global_add_ons": [],
+      "addons": [],
+      "jetpack_likes_enabled": true,
+      "jetpack_sharing_enabled": true,
+      "product_variations": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products/72",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://pureformpeptidesstore-zaclv.wpcomstaging.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    "variations": []
+  }
+]
